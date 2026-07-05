@@ -1,0 +1,15 @@
+界面名	添加类型，0场景 1常驻	是否允许多开	说明	界面类自定义类名	叠加顺序	界面资源	显示横幅广告（none：无，bottom：底部，top：顶部）	是否过滤插屏图片
+string	int	int	string	string	int	string	string	int
+id	type	more	des	customClassName	order	path	bannerType	RefuseFullPicture
+SCDialogNotify	1	1	提示窗	SCDialogNotify	113	sc-sdk/ui/SCDialogNotify	none	1
+SCTip	2	1	提示窗	SCTip	1000	sc-sdk/ui/SCTip	none	1
+SCDialogOnNet	2	0	网络请求中	SCDialogOnNet	115	sc-sdk/ui/SCDialogOnNet	none	1
+SCDialogShop	1	0	货币商店	SCDialogShop	50	sc-sdk/ui/SCDialogShop	none	1
+LayerMain	0	0	游戏主界面	MyLayerMain	1	prefab/layer/LayerMain	none	1
+NotifySettings	0	0	游戏设置界面	MyNotifySettings	11	prefab/layer/NotifySettings	none	0
+LayerGame	0	0	游戏页面	MyLayerGame	2	prefab/layer/LayerGame	none	1
+LayerPause	0	0	暂停页面	MyLayerPause	4	prefab/layer/LayerPause	none	1
+LayerRevive	0	0	复活页面	MyLayerRevive	3	prefab/layer/LayerRevive	none	1
+LayerSettleLose	0	0	失败页面	MyLayerSettleLose	5	prefab/layer/LayerSettleLose	none	0
+LayerSettleWin	0	0	胜利页面	MyLayerSettleWin	6	prefab/layer/LayerSettleWin	none	0
+NotifyAddInsList	1	1	获得实例，使用页面	NotifyAddInsList	100	prefab/module/ins/NotifyAddInsList	none	1

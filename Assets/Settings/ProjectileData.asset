@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 611fca51fc1dcd44e9a784bf77954f5b, type: 3}
+  m_Name: ProjectileData
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectileDataHolder
+  slots:
+  - name: Armor-Piercing
+    desc: AP_DESC
+    projectile: {fileID: 4373673397614744291, guid: aac197bed2b0b484b859cd478aafabb7,
+      type: 3}
+    isHoming: 0
+    isFire: 0
+    projectileCost: 100
+    projectileCount: 0
+    infinity: 0
+    maxLevel: 10
+    damageScale: {x: 1.25, y: 2}
+    fireTime: {x: 0, y: 0}
+    fireDamagePerSecond: {x: 0, y: 0}
+    icon: {fileID: 652857947, guid: 90a015ff0b9fe90478d37b47d416098d, type: 3}
+    uiScale: 1
+    upgradeCost: 200
+  - name: Dragon's Breath
+    desc: DB_DESC
+    projectile: {fileID: 4373673397614744291, guid: e73ebe6816963e74fb5d088983957589,
+      type: 3}
+    isHoming: 0
+    isFire: 1
+    projectileCost: 100
+    projectileCount: 0
+    infinity: 0
+    maxLevel: 10
+    damageScale: {x: 0.5, y: 0.8}
+    fireTime: {x: 3, y: 7}
+    fireDamagePerSecond: {x: 10, y: 50}
+    icon: {fileID: -612323999, guid: 925311e6234c9894bab9f1ea3865e76c, type: 3}
+    uiScale: 1.4
+    upgradeCost: 200
+  - name: Rocket
+    desc: RO_DESC
+    projectile: {fileID: 4373673397614744291, guid: c0511c0235bcfda4f97a427cc40e6a63,
+      type: 3}
+    isHoming: 1
+    isFire: 0
+    projectileCost: 300
+    projectileCount: 0
+    infinity: 0
+    maxLevel: 10
+    damageScale: {x: 3, y: 6}
+    fireTime: {x: 0, y: 0}
+    fireDamagePerSecond: {x: 0, y: 0}
+    icon: {fileID: 969291442, guid: 41766b65775fb0346807f32546b4b737, type: 3}
+    uiScale: 1
+    upgradeCost: 600
+  defaultProjectile:
+    name: default
+    desc: DESC
+    projectile: {fileID: 4373673397614744291, guid: cf46329fab1599249aa1c5f5df6da666,
+      type: 3}
+    isHoming: 0
+    isFire: 0
+    projectileCost: 0
+    projectileCount: -1
+    infinity: 1
+    maxLevel: 2
+    damageScale: {x: 1, y: 1}
+    fireTime: {x: 0, y: 0}
+    fireDamagePerSecond: {x: 0, y: 0}
+    icon: {fileID: -36990568, guid: b63200a3ba97ca742939aea75ebf23eb, type: 3}
+    uiScale: 1
+    upgradeCost: 0
+  defaultAA:
+    name: defaultAA
+    desc: DESC
+    projectile: {fileID: 4373673397614744291, guid: cf46329fab1599249aa1c5f5df6da666,
+      type: 3}
+    isHoming: 0
+    isFire: 0
+    projectileCost: 0
+    projectileCount: -1
+    infinity: 1
+    maxLevel: 2
+    damageScale: {x: 1, y: 1}
+    fireTime: {x: 0, y: 0}
+    fireDamagePerSecond: {x: 0, y: 0}
+    icon: {fileID: 21300000, guid: 0c16de4479164df48b714c0ca0f12fb4, type: 3}
+    uiScale: 1
+    upgradeCost: 0

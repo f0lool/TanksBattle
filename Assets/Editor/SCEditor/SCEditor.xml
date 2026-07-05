@@ -1,0 +1,2819 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SCEditor</name>
+    </assembly>
+    <members>
+        <member name="T:SCEditor.EConfig">
+            <summary>
+            <para>class IL转换工具类</para>
+            <para>version 2021.08.18 ljf</para>
+            </summary>
+            <summary>
+            <para>class IL转换工具类</para>
+            <para>version 2021.08.18 ljf</para>
+            </summary>
+        </member>
+        <member name="F:SCEditor.EConfig.LNeedOtherPlugins">
+            <summary>
+            必须的第三方插件(主要是为了发布时同步拷贝)
+            </summary>
+        </member>
+        <member name="F:SCEditor.EConfig.SExportProxyPath">
+            <summary>
+            代理导出目录
+            主要是发布时使用，和代理工程里导出资源使用
+            </summary>
+        </member>
+        <member name="F:SCEditor.EConfig.DevPluginName">
+            <summary>
+            开发的插件名 unitycomponen
+            </summary>
+        </member>
+        <member name="F:SCEditor.EConfig.RedColor">
+            <summary>
+            红色
+            </summary>
+        </member>
+        <member name="F:SCEditor.EConfig.CyanColor">
+            <summary>
+            青色
+            </summary>
+        </member>
+        <member name="F:SCEditor.EConfig.GreenColor">
+            <summary>
+            绿色
+            </summary>
+        </member>
+        <member name="F:SCEditor.EConfig.PurpleColor">
+            <summary>
+            紫色
+            </summary>
+        </member>
+        <member name="F:SCEditor.EConfig.sILTagPreName">
+            <summary>
+            转换IL后，自定义的tag重命名前缀
+            </summary>
+        </member>
+        <member name="F:SCEditor.EConfig.AddressAssetsPath">
+            <summary>
+            address资源导出默认地址
+            </summary>
+        </member>
+        <member name="F:SCEditor.EConfig.AddressableAssetsDataName">
+            <summary>
+            address配置目录名
+            </summary>
+        </member>
+        <member name="P:SCEditor.EConfig.IsDevPlugin">
+            <summary>
+            是否是在开发 sdk组件中
+            </summary>
+        </member>
+        <member name="M:SCEditor.EConfig.IsShellProject">
+            <summary>
+            是否壳的主工程(非dll版，主要用于cmd调用时判断)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.EConfig.IsSDKProject">
+            <summary>
+            是否SDK开发工程
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:SCEditor.EConfig.PluginAndBranchName">
+            <summary>
+            获取插件名 如有分支拼接  _分支名
+            </summary>
+        </member>
+        <member name="M:SCEditor.EConfig.GetPlayerConfig``1(SCEditor.EPlayerPrefsEnum)">
+            <summary>
+            获取本地缓存数据
+            </summary>
+            <param name="key">EPlayerPrefsEnum.key</param>
+        </member>
+        <member name="M:SCEditor.EConfig.SetPlayerConfig(SCEditor.EPlayerPrefsEnum,System.Object)">
+            <summary>
+            存储本地缓存数据
+            </summary>
+            <param name="key">key</param>
+            <param name="value">值</param>
+        </member>
+        <member name="M:SCEditor.EConfig.GetDataPath(System.String,System.Boolean,System.String)">
+            <summary>
+            获取真实路径 (Application.dataPath + "/" 拼接)
+            </summary>
+            <param name="path">要拼接的路径</param>
+            <param name="parent">是否跟目录</param>
+            <param name="sFileName">文件名评价</param>
+        </member>
+        <member name="F:SCEditor.EConfig.sdkName">
+            <summary>
+            SDK名称 SCSDK.dll
+            </summary>
+        </member>
+        <member name="P:SCEditor.EConfig.sdkPath">
+            <summary>
+            获取sdk路径  Standalone/SCSDK.dll
+            </summary>
+        </member>
+        <member name="M:SCEditor.EConfig.GetSdkMetaTemplatePath(System.String)">
+            <summary>
+            获取sdkmeta的模板路径
+            </summary>
+            <param name="platform">平台名</param>
+        </member>
+        <member name="F:SCEditor.EConfig.lSdkPlatformList">
+            <summary>
+            sdk平台列表目录名
+            </summary>
+        </member>
+        <member name="F:SCEditor.EConfig.scEditorName">
+            <summary>
+            SCEditor名称 SCEditor.dll
+            </summary>
+        </member>
+        <member name="P:SCEditor.EConfig.scEditorPath">
+            <summary>
+            获取SCEditor路径  SCEditor.dll
+            </summary>
+        </member>
+        <member name="F:SCEditor.SCSDKUpdate.sFixFileName">
+            <summary>
+            过渡脚本名
+            </summary>
+        </member>
+        <member name="F:SCEditor.SCSDKUpdate.selectedPackName">
+            <summary>
+            选中的Package包名
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.GetDemoPackagePath(System.String,System.String)">
+            <summary>
+            获得demo的资源包路径
+            </summary>
+            <param name="sSDKVer"></param>
+            <param name="sPackageName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.ImportAllDll(System.IO.DirectoryInfo,System.String)">
+            <summary>
+            导入SCEditor.dll和SCSDK.dll
+            </summary>
+            <param name="demoInfo">Demo工程目录（Assets的上级的上级）</param>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.ImportEditorDll(System.IO.DirectoryInfo,System.String,System.Boolean)">
+            <summary>
+            导入SCEditor.Dll
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.ImportSDKDll(System.IO.DirectoryInfo,System.String,System.Boolean)">
+            <summary>
+            导入SCSDK.Dll
+            </summary>
+            <param name="demoInfo">Demo工程目录（Assets的上级的上级）</param>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.DoResourcesReplace(System.String,System.Boolean)">
+            <summary>
+            替换修复资源
+            </summary>
+            <param name="resourcesPath">修复路径</param>
+            <param name="bAsset">是否是asset表信息</param>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.DoPrefabAfterImport(System.Collections.Generic.IEnumerable{System.String})">
+            <summary>
+            预制体导完操作
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.DoAssetAfterImport(System.Collections.Generic.IEnumerable{System.String})">
+            <summary>
+            其他资源导完操作
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.OnImportDllEnd(System.String,System.String)">
+            <summary>
+            导入Dll结束（SDKUpdateHelper中临时代码反射调用）
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.DoConfigUnion">
+            <summary>
+            整合配置
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.DoConfigUnion_Table(System.String[])">
+            <summary>
+            整合txt配置
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.DoConfigUnion_Asset(System.String[])">
+            <summary>
+            整合asset配置
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.DoConfigUnion_Excel(System.String[])">
+            <summary>
+            整合Excel配置
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.GetImportedTables(System.String[],System.String[],System.IO.SearchOption)">
+            <summary>
+            获取已导入的配置文件
+            </summary>
+            <param name="targetFolder">要查找的文件夹</param>
+            <param name="searchPattern">查找文件类型</param>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.GetFilesByExtensions(System.String[],System.String[],System.IO.SearchOption)">
+            <summary>
+            根据后缀列表，获取指定目录下的文件
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.GetModulesToRemove">
+            <summary>
+            获取要过滤的模块
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.CombineExcel(System.String,System.String,System.String,System.String[])">
+            <summary>
+            合并Excel表格
+            </summary>
+            <param name="tempFile">新表</param>
+            <param name="targetFile">旧表</param>
+            <param name="writeToPath">合并后路径</param>
+            <param name="modulesToRemove">要去除的模块</param>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.CombineTable(System.String,System.String,System.String,System.String[])">
+            <summary>
+            合并Txt表格
+            </summary>
+            <param name="tempTxtFile">新表</param>
+            <param name="targetTxtFile">旧表</param>
+            <param name="writeToPath">合并后路径</param>
+            <param name="modulesToRemove">要去除的模块</param>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.GetCombinedTableCellMap(System.String[],System.String[],System.String[])">
+            <summary>
+            合并表格内容
+            </summary>
+            <param name="lTempTxtFileLines">新表行数据</param>
+            <param name="lTargetTxtFileLines">旧表行数据</param>
+            <param name="modulesToRemove">要去除的模块</param>
+            <returns>(列key,(行key,单元格值))字典结构</returns>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.GetTableCellMap(System.String[],System.String[],System.String[],System.String)">
+            <summary>
+            获取表格结构数据
+            </summary>
+            <param name="lTxtLines">表格行文本</param>
+            <param name="lColIDs">表格列id数组</param>
+            <param name="lTotalColIDs">所有列id数组（用于自动补全）</param>
+            <param name="commonMark">行id后缀，用于后续合并时区分用</param>
+            <returns>(列key,(行key,单元格值))字典结构</returns>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.CellMapToContentLines(System.Collections.Generic.Dictionary{System.String,System.Collections.Generic.Dictionary{System.String,System.String}})">
+            <summary>
+            根据表格结构字典拼装表格文本内容
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.CombineAndRemoveModuleCommonsBlocks(System.String[],System.String[])">
+            <summary>
+            合并+移除注释块
+            </summary>
+            <param name="txtFileLines">目标txt文本行数据</param>
+            <param name="modulesToRemove">要移除的模块注释数组(模块名)</param>
+        </member>
+        <member name="M:SCEditor.SCSDKUpdate.GetTxtModuleCommonLayout(System.String[])">
+            <summary>
+            获取（模块，包裹行）格式的表格结构
+            </summary>
+            <param name="txtFileLines">表格行数组</param>
+            <returns>(行特殊key,行key,行文本)</returns>
+        </member>
+        <member name="T:SCEditor.SCSerializableMethodDropdown">
+            <summary>
+            可序列化API下拉菜单
+            </summary>
+        </member>
+        <member name="F:SCEditor.SCSerializableMethodDropdown.instance">
+            <summary>
+            API下拉菜单
+            </summary>
+        </member>
+        <member name="F:SCEditor.SCSerializableMethodDropdown.dDropDownMap">
+            <summary>
+            API下拉菜单映射（可序列化API定义类，下拉菜单）
+            </summary>
+        </member>
+        <member name="F:SCEditor.SCSerializableMethodDropdown.dMethodMenuNameMap">
+            <summary>
+            可序列化API菜单名映射（API名，菜单名）
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSerializableMethodDropdown.GetCustomDropdownByType(System.Type)">
+            <summary>
+            根据可序列化API定义类获取下拉菜单
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSerializableMethodDropdown.GetMethodMenuNameByType(System.Type,System.String)">
+            <summary>
+            根据可序列化API定义类和API名，获取API的菜单显示名称
+            </summary>
+        </member>
+        <member name="T:SCEditor.SCSerializableMethodDropdown.DropdownItemBuildData">
+            <summary>
+            下拉菜单选项信息
+            </summary>
+        </member>
+        <member name="T:SCEditor.APIDropdownItem">
+            <summary>
+            自定义下拉搜索选项
+            </summary>
+        </member>
+        <member name="F:SCEditor.APIDropdownItem.name_method">
+            <summary>
+            菜单名
+            </summary>
+        </member>
+        <member name="M:SCEditor.TFile.WriteAllTextSafe(System.String,System.String)">
+            <summary>
+            安全的写入文件
+            </summary>
+            <param name="sFilePath"></param>
+            <param name="sData"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TFile.WriteAllBytesSafe(System.String,System.Byte[])">
+            <summary>
+            安全的写入文件
+            </summary>
+            <param name="sFilePath"></param>
+            <param name="sData"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TFile.DelFileByExtension(System.String,System.Collections.Generic.List{System.String},System.Boolean)">
+            <summary>
+            删除文件夹下的所有指定后缀的文件
+            </summary>
+            <param name="sFolderPath">文件夹地址</param>
+            <param name="lDel">后缀列表 {".meta"}</param>
+        </member>
+        <member name="M:SCEditor.TFile.DelEmptyFolders(System.String)">
+            <summary>
+            删除空文件夹
+            </summary>
+            <param name="sFolderPath"></param>
+        </member>
+        <member name="M:SCEditor.TFile.DeleteMeta(System.String)">
+            <summary>
+            删除meta文件
+            </summary>
+            <param name="sPath"></param>
+        </member>
+        <member name="F:SCEditor.CustomSDKConfig.SCScriptableObjectDrawer.lIgnoreSDKSOTypes">
+            <summary>
+            忽略显示控制的SDK内部ScriptObject类型
+            </summary>
+        </member>
+        <member name="T:SCEditor.CustomSDKConfig.SCScriptableObjectDrawer.BackgroundStyles">
+            <summary>
+            层级背景配置
+            </summary>
+        </member>
+        <member name="F:SCEditor.CustomSDKConfig.SCScriptableObjectDrawer.SHOW_SCRIPT_FIELD">
+            <summary>
+            是否显示ScriptableObject关联的脚本
+            </summary>
+        </member>
+        <member name="F:SCEditor.CustomSDKConfig.SCScriptableObjectDrawer.INNER_SPACING">
+            <summary>
+            内距
+            </summary>
+        </member>
+        <member name="F:SCEditor.CustomSDKConfig.SCScriptableObjectDrawer.OUTER_SPACING">
+            <summary>
+            外距
+            </summary>
+        </member>
+        <member name="F:SCEditor.CustomSDKConfig.SCScriptableObjectDrawer.BACKGROUND_STYLE">
+            <summary>
+            层级背景样式
+            </summary>
+        </member>
+        <member name="T:SCEditor.CustomSDKConfig.SDKConfigCustomEditor.ConfigSwitchStruct">
+            <summary>
+            ConfigSwitch类字段名映射(方便改动)
+            </summary>
+        </member>
+        <member name="F:SCEditor.CustomSDKConfig.SDKConfigCustomEditor.sModuleSwitchesFieldName">
+            <summary>
+            SDKConfig中模块列表字段名
+            </summary>
+        </member>
+        <member name="F:SCEditor.CustomSDKConfig.SDKConfigCustomEditor.sPeripheralSwitchesFieldName">
+            <summary>
+            SDKConfig中周边列表字段名
+            </summary>
+        </member>
+        <member name="F:SCEditor.CustomSDKConfig.SDKConfigCustomEditor.sFunctionSwitchesFieldName">
+            <summary>
+            SDKConfig中功能列表字段名
+            </summary>
+        </member>
+        <member name="F:SCEditor.CustomSDKConfig.SDKConfigCustomEditor.lFieldsToSkip_Parent">
+            <summary>
+            SDKConfig中隐藏默认显示的字段
+            </summary>
+        </member>
+        <member name="F:SCEditor.CustomSDKConfig.SDKConfigCustomEditor.lFildsToSkip_Item">
+            <summary>
+            ConfigSwitch类中要隐藏默认显示的字段
+            </summary>
+        </member>
+        <member name="F:SCEditor.CustomSDKConfig.SDKConfigCustomEditor.lFieldsToSkip_Proxy">
+            <summary>
+            代理隐藏默认显示的字段
+            </summary>
+        </member>
+        <member name="M:SCEditor.CustomSDKConfig.SDKConfigCustomEditor.Init">
+            <summary>
+            编辑器刷新时保存数据
+            </summary>
+        </member>
+        <member name="M:SCEditor.CustomSDKConfig.SDKConfigCustomEditor.SetModuleSwitchesOpen(System.String,System.Object)">
+            <summary>
+            设置周边模块是否开启
+            </summary>
+            <param name="sModuleName"></param>
+            <param name="val"></param>
+        </member>
+        <member name="M:SCEditor.CustomSDKConfig.SDKConfigCustomEditor.ReorderableListElementDrawer(UnityEditorInternal.ReorderableList,UnityEngine.Rect,System.Int32,System.Collections.Generic.Dictionary{System.Int32,System.Boolean})">
+            <summary>
+            绘制列表
+            </summary>
+        </member>
+        <member name="M:SCEditor.CustomSDKConfig.SDKConfigCustomEditor.OnImportPackageCompleted(System.String)">
+            <summary>
+            导入unitypackage完成事件
+            </summary>
+        </member>
+        <member name="M:SCEditor.CustomSDKConfig.SDKConfigCustomEditor.DrawArrowIcon(UnityEngine.Rect,System.Boolean)">
+            <summary>
+            Foldout右边箭头图标
+            </summary>
+        </member>
+        <member name="M:SCEditor.CustomSDKConfig.SDKConfigCustomEditor.DrawLinkedProperties(UnityEditor.SerializedProperty,UnityEngine.Object,UnityEngine.Rect)">
+            <summary>
+            绘制关联配置项
+            </summary>
+        </member>
+        <member name="M:SCEditor.CustomSDKConfig.SDKConfigCustomEditor.GetLinkedPropertiesHeight(UnityEditor.SerializedProperty,UnityEngine.Object)">
+            <summary>
+            计算关联配置项高度
+            </summary>
+        </member>
+        <member name="T:SCEditor.SDKMetaFile">
+            <summary>
+            固定的meta文件(暂时只要固定editor和win平台就可以了)
+            </summary>
+        </member>
+        <member name="F:SCEditor.SDKMetaFile.SWinMetaGuid">
+            <summary>
+            win32的meta文件
+            </summary>
+            <value></value>
+        </member>
+        <member name="F:SCEditor.SDKMetaFile.SAndroidMetaGuid">
+            <summary>
+            安卓的meta文件
+            </summary>
+            <value></value>
+        </member>
+        <member name="F:SCEditor.SDKMetaFile.SIosMetaGuid">
+            <summary>
+            安卓的meta文件
+            </summary>
+            <value></value>
+        </member>
+        <member name="F:SCEditor.SDKMetaFile.SIosMetaFile">
+            <summary>
+            ios的meta文件
+            </summary>
+            <value></value>
+        </member>
+        <member name="T:SCEditor.TCoroutine">
+            <summary>
+            编辑器协程工具
+            </summary>
+        </member>
+        <member name="F:SCEditor.TCoroutine.lEditorCoroutineList">
+            <summary>
+            编辑器协程存储(原协程方法要转换成 EditorCoroutine)
+            </summary>
+        </member>
+        <member name="M:SCEditor.TCoroutine.StartCoroutine(System.Collections.IEnumerator)">
+            <summary>
+            运行协程
+            </summary>
+            <param name="iterator"></param>
+        </member>
+        <member name="M:SCEditor.TCoroutine.Find(System.Collections.IEnumerator,SCEditor.TCoroutine.EditorCoroutine@)">
+            <summary>
+            是否已存在
+            </summary>
+            <param name="iterator">协程迭代器</param>
+        </member>
+        <member name="M:SCEditor.TCoroutine.Update">
+            <summary>
+            缓冲区协程迭代器 添加到真实运行的协程数组内 运行协程
+            </summary>
+        </member>
+        <member name="T:SCEditor.TCoroutine.EditorCoroutine">
+            <summary>
+            编辑器协程迭代器封装
+            </summary>
+        </member>
+        <member name="T:SCEditor.TEditorData">
+            <summary>
+            编辑器数据管理(主要是防止资源刷新时数据丢失)
+            </summary>
+        </member>
+        <member name="T:SCEditor.TEditorData.TListerData">
+            <summary>
+            监听列表的数据格式
+            </summary>
+        </member>
+        <member name="F:SCEditor.TEditorData._lInitializeOnLoadFun">
+            <summary>
+            刷新回调列表
+            </summary>
+            <typeparam name="TListerData"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="F:SCEditor.TEditorData._bStop">
+            <summary>
+            是否停止
+            </summary>
+        </member>
+        <member name="F:SCEditor.TEditorData._bLoadEnd">
+            <summary>
+            是否加载完成
+            </summary>
+        </member>
+        <member name="M:SCEditor.TEditorData.OnCheckOnLoadMethod(System.Boolean)">
+            <summary>
+            检测初始化后加载的方法使用是否规范(最好使用工具的 TEditorData.AddInitializeOnLoadLister 不然怕会有冲突)
+            </summary>
+        </member>
+        <member name="M:SCEditor.TEditorData.CheckInitializeOnLoad">
+            <summary>
+            检测工具版本，同步最新的
+            </summary>
+        </member>
+        <member name="M:SCEditor.TEditorData._checkInitializeOnLoad">
+            <summary>
+            延时一点判断避开其他相同功能的函数
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEditorData.AddInitializeOnLoadLister(System.Action{System.Int32},System.Int32)">
+            <summary>
+            添加刷新完成回调函数
+            </summary>
+            <param name="funCall"></param>
+            <param name="iOrder">越小越前调用，默认0</param>
+        </member>
+        <member name="M:SCEditor.TEditorData.StopInitializeOnLoadLister">
+            <summary>
+            停止监听
+            </summary>
+        </member>
+        <member name="T:SCEditor.TEditorData.EEditorDataType">
+            <summary>
+            编辑器缓存数据类型
+            </summary>
+        </member>
+        <member name="F:SCEditor.TEditorData.EEditorDataType.Temp">
+            <summary>
+            临时(保存在Temp文件夹里，项目关闭后自动删除)
+            </summary>
+        </member>
+        <member name="F:SCEditor.TEditorData.EEditorDataType.Library">
+            <summary>
+            临时(保存在Library文件夹里，需要手动删除)
+            </summary>
+        </member>
+        <member name="F:SCEditor.TEditorData._sFileName">
+            <summary>
+            保存文件名
+            </summary>
+        </member>
+        <member name="M:SCEditor.TEditorData._getSavePath(SCEditor.TEditorData.EEditorDataType)">
+            <summary>
+            获得保存的路径
+            </summary>
+            <param name="eType"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEditorData._getAllEditorData(SCEditor.TEditorData.EEditorDataType)">
+            <summary>
+            获得存储的数据
+            </summary>
+            <param name="eType"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEditorData.SetEditorData(System.String,System.Object,SCEditor.TEditorData.EEditorDataType)">
+            <summary>
+            设置缓存数据
+            </summary>
+            <param name="sKey"></param>
+            <param name="oVal"></param>
+            <param name="eType"></param>
+        </member>
+        <member name="M:SCEditor.TEditorData.GetEditorData``1(System.String,SCEditor.TEditorData.EEditorDataType,``0,System.Boolean)">
+            <summary>
+            获得缓存数据
+            </summary>
+            <param name="sKey"></param>
+            <param name="eType"></param>
+            <typeparam name="T"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEditorData.DelEditorData(System.String,SCEditor.TEditorData.EEditorDataType)">
+            <summary>
+            删除数据
+            </summary>
+            <param name="sKey"></param>
+            <param name="eType"></param>
+        </member>
+        <member name="M:SCEditor.TEditorData.DelAllEditorData(SCEditor.TEditorData.EEditorDataType)">
+            <summary>
+            删除所有
+            </summary>
+            <param name="eType"></param>
+        </member>
+        <member name="M:SCEditor.TEditorData.SetTempData(System.String,System.Object)">
+            <summary>
+            设置数据
+            </summary>
+            <param name="sKey"></param>
+            <param name="val"></param>
+        </member>
+        <member name="M:SCEditor.TEditorData.GetTempData``1(System.String,System.Boolean)">
+            <summary>
+            获得数据
+            </summary>
+            <param name="sKey"></param>
+            <typeparam name="T"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEditorData.GetTempData``1(System.String,``0)">
+            <summary>
+            获取数据，不存在则返回传入的默认值
+            </summary>
+            <param name="sKey"></param>
+            <param name="defVal"></param>
+            <typeparam name="T"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEditorData.DelTempData(System.String)">
+            <summary>
+            删除数据
+            </summary>
+            <param name="sKey"></param>
+        </member>
+        <member name="F:SCEditor.TEditorData.CONST_BUILD_KEY">
+            <summary>
+            打包临时数据(打包完成后删除)
+            </summary>
+        </member>
+        <member name="M:SCEditor.TEditorData.SetBuildTempData(System.String,System.Object)">
+            <summary>
+            设置数据
+            </summary>
+            <param name="sKey"></param>
+            <param name="val"></param>
+        </member>
+        <member name="M:SCEditor.TEditorData.GetBuildTempData``1(System.String,System.Boolean)">
+            <summary>
+            获得打包临时数据
+            </summary>
+            <param name="sKey"></param>
+            <typeparam name="T"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEditorData.GetBuildTempData``1(System.String,``0)">
+            <summary>
+            获取打包临时数据，不存在则返回传入的默认值
+            </summary>
+            <param name="sKey"></param>
+            <param name="defVal"></param>
+            <typeparam name="T"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEditorData.DelAllBuildTempData">
+            <summary>
+            删除打包临时数据
+            </summary>
+            <param name="sKey"></param>
+        </member>
+        <member name="M:SCEditor.SCEditorTools_Other.AutoAddComponent(System.Type,System.Type[],System.Func{UnityEngine.Component,System.Boolean})">
+            <summary>
+            自动挂载组件
+            </summary>
+            <param name="findObjType">要查找的节点类型<seealso cref="T:UnityEngine.Component"></seealso></param>
+            <param name="lAddCompTypes">要自动挂载的组件类型</param>
+            <param name="findFilter">节点过滤Function</param>
+        </member>
+        <member name="T:SCEditor.TFileChange">
+            <summary>
+            文件改动监听
+            </summary>
+        </member>
+        <member name="F:SCEditor.TFileChange.FileChangeData.lFilePath">
+            <summary>
+            改动的文件
+            </summary>
+            <value></value>
+        </member>
+        <member name="F:SCEditor.TFileChange.FileChangeData.funCall">
+            <summary>
+            改动回调
+            </summary>
+        </member>
+        <member name="F:SCEditor.TFileChange.FileChangeData.sRootPath">
+            <summary>
+            监听的目录
+            </summary>
+        </member>
+        <member name="F:SCEditor.TFileChange.dChangeData">
+            <summary>
+            改动的数据
+            </summary>
+            <typeparam name="string"></typeparam>
+            <typeparam name="FileChangeData"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="F:SCEditor.TFileChange.dChangeFile">
+            <summary>
+            更新的配置表名称（* 表示更新所有配置）
+            </summary>
+            <typeparam name="string">监听的地址</typeparam>
+            <typeparam name="string"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TFileChange.AddListener(System.String,System.Action{System.String,System.IO.WatcherChangeTypes})">
+            <summary>
+            增加监听文件改动
+            </summary>
+            <param name="sPath"></param>
+            <param name="funCall"></param>
+        </member>
+        <member name="M:SCEditor.TFileChange.OnDataTableChanged(System.Object,System.IO.FileSystemEventArgs)">
+            <summary>
+            接收文件变更事件
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="T:SCEditor.SCEngine">
+            <summary>
+            引擎相关(主要是版本区分)
+            </summary>
+            <summary>
+            引擎接口
+            </summary>
+        </member>
+        <member name="P:SCEditor.SCEngine.sCurUnityVer">
+            <summary>
+            当前unity版本
+            </summary>
+        </member>
+        <member name="F:SCEditor.SCEngine.SEngineVer">
+            <summary>
+            引擎版本
+            </summary>
+        </member>
+        <member name="F:SCEditor.SCEngine.SExportProxyPath">
+            <summary>
+            代理导出目录
+            主要是发布时使用，和代理工程里导出资源使用
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCEngine.GetTargetDefine(UnityEditor.BuildTargetGroup)">
+            <summary>
+            获得平台的宏定义
+            </summary>
+            <param name="targetGroup"></param>
+            <returns></returns>
+        </member>
+        <member name="T:SCEditor.SDKMetaFixer">
+            <summary>
+            SDK的meta文件修复
+            </summary>
+        </member>
+        <member name="F:SCEditor.SDKMetaFixer.SSDKNAME">
+            <summary>
+            SDK的名字
+            </summary>
+        </member>
+        <member name="F:SCEditor.SDKMetaFixer._dSDKTarget">
+            <summary>
+            sdk固定的平台设置
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.SDKMetaFixer.Init">
+            <summary>
+            判断SDK的meta是否同步
+            </summary>
+        </member>
+        <member name="M:SCEditor.SDKMetaFixer.InitSDKMeta">
+            <summary>
+            检测和刷新SDK的meta文件(包括脚本修复)
+            </summary>
+        </member>
+        <member name="M:SCEditor.SDKMetaFixer._getFileMetaGuid(System.String)">
+            <summary>
+            获得文件的guid
+            </summary>
+            <param name="sPath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.SDKMetaFixer.GetPluginsName(UnityEditor.BuildTarget)">
+            <summary>
+            根据平台获得平台的名字(主要是有些是自己适配的，如BuildTarget.NoTarget为所有平台，GameCoreXboxOne为 Editor)
+            </summary>
+            <param name="eTarget"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.SDKMetaFixer._getAssemblyPlatforms(System.String)">
+            <summary>
+            获得当前dll支持的平台(BuildTarget.NoTarget为所有平台，GameCoreXboxOne为 Editor)
+            </summary>
+            <param name="sPath"></param>
+            <returns></returns>
+        </member>
+        <member name="F:SCEditor.SDKMetaFixer._sTempFixPath">
+            <summary>
+            临时修改文件地址
+            </summary>
+        </member>
+        <member name="M:SCEditor.SDKMetaFixer._getTempFixPath(System.String)">
+            <summary>
+            获得临时修复文件地址
+            </summary>
+            <param name="sAssetsPath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.SDKMetaFixer._fixSDKMetaAndRes(System.String)">
+            <summary>
+            修改SDK的meat(包括脚本和资源)
+            </summary>
+            <param name="sCurGuid"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.SDKMetaFixer._fixSDKMetaFile">
+            <summary>
+            修复SDK的meta文件(直接覆盖文本)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.SDKMetaFixer.FixSDKDllMetaByDll(System.String)">
+            <summary>
+            根据dll路径生成meta文件
+            </summary>
+            <param name="lPath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.SDKMetaFixer._fixResBySDKMeta(System.String,System.String)">
+            <summary>
+            根据新的和旧的guid修复资源
+            </summary>
+            <param name="sOldGuid"></param>
+            <param name="sNewGuid"></param>
+            <returns></returns>
+        </member>
+        <member name="T:SCEditor.ProcessCommandCmd">
+            <summary>
+            <para> 命令行调用 </para>
+            <para>说明 </para>
+            <para>时间 2021.12.21 ljf</para>
+            </summary>
+        </member>
+        <member name="M:SCEditor.ProcessCommandCmd.StartConsole">
+            <summary>
+            命令行模式Log窗口
+            </summary>
+        </member>
+        <member name="M:SCEditor.ProcessCommandCmd.CloseConsole">
+            <summary>
+            关闭命令行模式打开的Log窗口
+            </summary>
+        </member>
+        <member name="M:SCEditor.ProcessCommandCmd.RunCMD(System.String,System.String,System.String,System.Boolean)">
+            <summary>
+            编辑器中执行命令行
+            </summary>
+        </member>
+        <member name="M:SCEditor.ProcessCommandCmd.SvnCommand(System.String,System.String,System.Int32)">
+            <summary>
+            svn命令
+            </summary>
+            <param name="path">工作路径</param>
+            <param name="command">命令  update  commit</param>
+            <param name="iCloseonend"> 0.不自动关闭窗口,1.在没有错误的情况下关闭窗口,2.在没有错误和冲突的情况下关闭窗口,3.在没有错误、冲突、合并情况下关闭窗口 </param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ProcessCommandCmd.CreateShellExProcess(System.String,System.String,System.String,System.Boolean)">
+            <summary>
+            创建一个命令行执行进程
+            </summary>
+        </member>
+        <member name="M:SCEditor.ProcessCommandCmd.ExecuteCmd(System.String,System.Boolean)">
+            <summary>
+            执行系统cmd命令
+            </summary>
+            <param name="Command"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ProcessCommandCmd.GitPull(System.String)">
+            <summary>
+            拉取git
+            </summary>
+            <param name="sPath"></param>
+            <returns></returns>
+        </member>
+        <member name="T:SCEditor.OpenAssetAttribute">
+            <summary>
+            <para> 双击定位 到打印的地方 原本因为封装log 定位封装的位置上 </para>
+            <para>时间 2021.11.04 ljf</para>
+            </summary>
+        </member>
+        <member name="T:SCEditor.SCSerializableMethodDrawer">
+            <summary>
+            可序列化API编辑器面板绘制
+            </summary>
+        </member>
+        <member name="F:SCEditor.SCSerializableMethodDrawer.narrowLayout">
+            <summary>
+            是否为窄布局
+            </summary>
+        </member>
+        <member name="F:SCEditor.SCSerializableMethodDrawer._apiHolderIns">
+            <summary>
+            定义API的类实例
+            </summary>
+        </member>
+        <member name="F:SCEditor.SCSerializableMethodDrawer._apiHolderType">
+            <summary>
+            定义API的类
+            </summary>
+        </member>
+        <member name="F:SCEditor.SCSerializableMethodDrawer._customDropdown">
+            <summary>
+            API下拉菜单
+            </summary>
+        </member>
+        <member name="F:SCEditor.SCSerializableMethodDrawer.dListMap_callbackParams">
+            <summary>
+            回调参数列表映射
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSerializableMethodDrawer.DrawTargetProp(UnityEditor.SerializedProperty,UnityEngine.Rect)">
+            <summary>
+            显示对应的参数类型GUI
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCSerializableMethodDrawer.GetTargetProp(UnityEditor.SerializedProperty)">
+            <summary>
+            获取要显示的序列化参数
+            </summary>
+        </member>
+        <member name="T:SCEditor.ReplaceUpdateScript">
+            <summary>
+            <para>class 替换脚本</para>
+            </summary>
+        </member>
+        <member name="F:SCEditor.ReplaceUpdateScript.m_oldGuid">
+            <summary>
+            旧的Guid
+            </summary>
+        </member>
+        <member name="F:SCEditor.ReplaceUpdateScript.m_oldFileId">
+            <summary>
+            旧的FileID
+            </summary>
+        </member>
+        <member name="F:SCEditor.ReplaceUpdateScript.m_newGuid">
+            <summary>
+            替换的Guid
+            </summary>
+        </member>
+        <member name="F:SCEditor.ReplaceUpdateScript.m_newFileId">
+            <summary>
+            替换FileID
+            </summary>
+        </member>
+        <member name="F:SCEditor.ReplaceUpdateScript.sLineHitKey">
+            <summary>
+            脚本特征值 
+            </summary>
+        </member>
+        <member name="F:SCEditor.ReplaceUpdateScript.sNewScriptKey">
+            <summary>
+            新的一个脚本特征值 
+            </summary>
+        </member>
+        <member name="F:SCEditor.ReplaceUpdateScript.bDefaultValue">
+            <summary>
+            是否默认值(替换多语言)
+            </summary>
+        </member>
+        <member name="M:SCEditor.ReplaceUpdateScript.OnWizardUpdate">
+            <summary>
+            页面更新
+            </summary>
+        </member>
+        <member name="M:SCEditor.ReplaceUpdateScript.OnWizardOtherButton">
+            <summary>
+            脚本丢失修复
+            </summary>
+        </member>
+        <member name="M:SCEditor.ReplaceUpdateScript.OnWizardCreate">
+            <summary>
+            脚本替换
+            </summary>
+        </member>
+        <member name="M:SCEditor.ReplaceUpdateScript.CheckReplace">
+            <summary>
+            检测并替换
+            </summary>
+        </member>
+        <member name="M:SCEditor.ReplaceUpdateScript.ScriptInfoReplace(System.Collections.Generic.List{System.String},System.Int32)">
+            <summary>
+            替换新的脚本信息
+            </summary>
+        </member>
+        <member name="M:SCEditor.ReplaceUpdateScript.ReplaceScript(System.Boolean,System.Boolean)">
+            <summary>
+            改变更新脚本
+            </summary>
+            <param name="bReplace">是否是替换脚本</param>
+            <param name="bLanguage">是否多语言脚本替换</param>
+        </member>
+        <member name="M:SCEditor.ReplaceUpdateScript.addLanguageCompScript(System.String)">
+            <summary>
+            添加多语言新脚本
+            </summary>
+            <param name="path">要添加资源路径</param>
+        </member>
+        <member name="M:SCEditor.ReplaceUpdateScript._addLanguageScript(UnityEngine.GameObject)">
+            <summary>
+            添加多语言脚本
+            </summary>
+            <param name="go">要添加脚本的节点</param>
+        </member>
+        <member name="T:SCEditor.SCSerializableMethodListDrawer">
+            <summary>
+            可序列化API列表编辑器面板绘制
+            </summary>
+        </member>
+        <member name="M:SCEditor.SDKUpdateOption.OnAfterUpdate(SCEditor_Build.TEBWaitEditor.WaitData)">
+            <summary>
+            SDK升级后的操作，在SDKUpdateHelper中反射调用
+            </summary>
+        </member>
+        <member name="T:SCEditor.CustomBaseAttribute">
+            <summary>
+            定义对带有 `CustomLabelAttribute` 特性的字段的面板内容的绘制行为。
+            </summary>
+        </member>
+        <member name="F:SCEditor.CustomBaseAttribute._bHide">
+            <summary>
+            是否隐藏属性
+            </summary>
+        </member>
+        <member name="M:SCEditor.CustomBaseAttribute.IsHideAttribute(UnityEditor.SerializedProperty,System.String,System.Object)">
+            <summary>
+            是否隐藏改属性
+            </summary>
+            <param name="property">要判断的属性</param>
+            <param name="sAttributeName">判断依据属性名</param>
+            <param name="oAttributeVal">判断依据属性值</param>
+        </member>
+        <member name="M:SCEditor.CustomBaseAttribute.IsHideAttribute(UnityEditor.SerializedProperty,System.Type,System.String,System.String[])">
+            <summary>
+            根据方法返回值判断是否隐藏该属性
+            </summary>
+            <param name="property">要判断的属性</param>
+            <param name="type">方法所在类</param>
+            <param name="methodName">方法名</param>
+            <param name="paramNames">要回传的参数名列表</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.CustomBaseAttribute.GetPropertyHeight(UnityEditor.SerializedProperty,UnityEngine.GUIContent)">
+            <summary>
+            如果是隐藏属性 该属性高度为 0
+            </summary>
+            <param name="property"></param>
+            <param name="label"></param>
+        </member>
+        <member name="M:SCEditor.CustomBaseAttribute.getValByProperty(UnityEditor.SerializedProperty)">
+            <summary>
+            获得属性的值
+            </summary>
+            <param name="oProperty"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.CustomBaseAttribute.getValByPropertyVal(System.Object)">
+            <summary>
+            默认值转换
+            </summary>
+            <param name="oAttributeVal"></param>
+            <returns></returns>
+        </member>
+        <member name="T:SCEditor.TEExcel">
+            <summary>
+            excel转data
+            </summary>
+        </member>
+        <member name="F:SCEditor.TEExcel.lExcels">
+            excel后缀 
+        </member>
+        <member name="F:SCEditor.TEExcel.lExcludeData">
+            <summary>
+            不需要的字符
+            </summary>
+            <value></value>
+        </member>
+        <member name="M:SCEditor.TEExcel.IsExcel(System.String)">
+            <summary>
+            是否是Excel文件
+            </summary>
+            <param name="sPath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEExcel.GetTableName(System.String)">
+            <summary>
+            获得表格名字
+            </summary>
+            <param name="sExcelPath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEExcel.UpperFirstChar(System.String)">
+            <summary>
+            将名称的首字母大写
+            </summary>
+            <param name="name">名称文本</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEExcel.GetInsertIndexAndClear(System.String[],System.String)">
+            <summary>
+            获取文本要插入的位置并清理从{key}标识-{key}End标识之间的内容
+            </summary>
+            <param name="list">每一行文本内容</param>
+            <param name="key">插入到指定位置的名称标识</param>
+        </member>
+        <member name="M:SCEditor.TEExcel.AddNamespaceByFile(System.String,System.String)">
+            <summary>
+            将文件增加命名空间
+            </summary>
+            <param name="sPath"></param>
+            <param name="sName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEExcel.AddNamespace(System.String[],System.String)">
+            <summary>
+            增加命名空间
+            </summary>
+            <param name="lLine"></param>
+            <param name="sName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEExcel.ChangeTabToEmpty(System.String[])">
+            <summary>
+            将\t转为4个空格
+            </summary>
+            <param name="lLine"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEExcel.NumberToColumn(System.Int32)">
+            <summary>
+            索引转Excel表头符
+            </summary>
+            <param name="index"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEExcel.ReplaceData(System.String)">
+            <summary>
+            字符替换
+            </summary>
+            <param name="sOldStr"></param>
+            <returns></returns>
+        </member>
+        <member name="T:SCEditor.CustomRangeDrawer">
+            <summary>
+            定义对带有 `CustomBoolAttribute` 特性的字段的面板内容的绘制行为。
+            </summary>
+        </member>
+        <member name="M:SCEditor.CustomRangeDrawer.updateLabelName(UnityEngine.Rect,UnityEditor.SerializedProperty,UnityEngine.GUIContent)">
+            <summary>
+            更新标签
+            </summary>
+            <param name="position"></param>
+            <param name="property"></param>
+            <param name="label"></param>
+        </member>
+        <member name="T:SCEditor.SCTextEffectWarningEditor">
+            <summary>
+            字体描边组件在inspector上显示提示信息
+            </summary>
+        </member>
+        <member name="F:SCEditor.SCTextEffectWarningEditor.style">
+            <summary>
+            GUI样式
+            </summary>
+        </member>
+        <member name="F:SCEditor.SCTextEffectWarningEditor.content">
+            <summary>
+            显示内容
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCTextEffectWarningEditor._updateStyle">
+            <summary>
+            更新样式及内容显示
+            </summary>
+        </member>
+        <member name="T:SCEditor.TExcelPlugin">
+            <summary>
+            Excel管理
+            </summary>
+        </member>
+        <member name="F:SCEditor.TExcelPlugin.sPluginsName">
+            <summary>
+            插件名
+            </summary>
+        </member>
+        <member name="F:SCEditor.TExcelPlugin.sExcelRootPath">
+            <summary>
+            Excel目录地址
+            </summary>
+        </member>
+        <member name="F:SCEditor.TExcelPlugin.sConfigPath">
+            <summary>
+            生成的目标地址
+            </summary>
+        </member>
+        <member name="F:SCEditor.TExcelPlugin.sTableVoPath">
+            <summary>
+            生成的TableVo目标地址
+            </summary>
+        </member>
+        <member name="M:SCEditor.TExcelPlugin._isCurPlugins(System.String)">
+            <summary>
+            是否当前插件的文件
+            </summary>
+            <param name="sFilePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TExcelPlugin.Run(System.String,System.Action{SCEditor.EExcelChangeResult})">
+            <summary>
+            开始转换
+            </summary>
+            <param name="sChangeFilePath"></param>
+            <param name="funCall"></param>
+        </member>
+        <member name="M:SCEditor.TExcelPlugin._run(System.String,System.Action{SCEditor.EExcelChangeResult})">
+            <summary>
+            转换逻辑
+            </summary>
+            <param name="sChangeFilePath"></param>
+            <param name="funCall"></param>
+        </member>
+        <member name="M:SCEditor.TExcelPlugin._onChangeFile(System.Action{SCEditor.EExcelChangeResult})">
+            <summary>
+            有改动
+            </summary>
+            <param name="funCall"></param>
+        </member>
+        <member name="M:SCEditor.TExcelPlugin._toTableVo(System.String,System.Collections.Generic.Dictionary{System.String,SCEditor.ExcelTableData},System.String,System.Action{SCEditor.EExcelChangeResult})">
+            <summary>
+            转换TableVo和EnumTable
+            </summary>
+            <param name="dAllData"></param>
+            <param name="sAimPath"></param>
+            <param name="funCall"></param>
+        </member>
+        <member name="M:SCEditor.TExcelPlugin._toSCParam(System.Collections.Generic.Dictionary{System.String,SCEditor.ExcelTableData},System.String,System.Action{SCEditor.EExcelChangeResult})">
+            <summary>
+            转换 SCParam 和 SCEnumTable
+            </summary>
+            <param name="dAllData"></param>
+            <param name="sAimPath"></param>
+            <param name="funCall"></param>
+        </member>
+        <member name="M:SCEditor.TExcelPlugin._toEnumTable(System.String,System.String,System.Collections.Generic.Dictionary{System.String,SCEditor.ExcelTableData},System.String,System.Action{SCEditor.EExcelChangeResult})">
+            <summary>
+            转换 EnumTable
+            </summary>
+            <param name="dAllData"></param>
+            <param name="sAimPath"></param>
+            <param name="funCall"></param>
+        </member>
+        <member name="T:SCEditor.SCCheckPrefab">
+            <summary>
+            编辑器下，预制体有改动时，检测预制体挂的BaseNode下的节点是否有误删的
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCCheckPrefab.OnHierarchyChanged">
+            <summary>
+            监测改动
+            </summary>
+        </member>
+        <member name="M:SCEditor.SCCheckPrefab.CheckPrefab(UnityEngine.GameObject,System.String)">
+            <summary>
+            检测预制体
+            </summary>
+            <param name="obj"></param>
+            <param name="sAssetPath"></param>
+        </member>
+        <member name="M:SCEditor.SCCheckPrefab.CheckScene">
+            <summary>
+            检测场景
+            </summary>
+            <param name="obj"></param>
+            <param name="sAssetPath"></param>
+        </member>
+        <member name="T:SCEditor.TConfig">
+            <summary>
+            配置相关(主要是版本区分)
+            </summary>
+        </member>
+        <member name="F:SCEditor.TConfig.SBuildDllTime">
+            <summary>
+            打dll时间，会动态替换
+            </summary>
+        </member>
+        <member name="M:SCEditor.TDebug.Log(System.String,SCEditor.TDebug.LogType)">
+            <summary>
+            可以在最前面使用 using Debug = SCEditor.TEBDebug; 进行全局替换
+            </summary>
+            <param name="sDes"></param>
+            <param name="eLogType"></param>
+        </member>
+        <member name="T:SCEditor.CustomLabelDrawer">
+            <summary>
+            定义对带有 `CustomLabelAttribute` 特性的字段的面板内容的绘制行为。
+            </summary>
+        </member>
+        <member name="T:SCEditor.CustomMoreDrawer">
+            <summary>
+            定义对带有 `CustomBoolAttribute` 特性的字段的面板内容的绘制行为。
+            </summary>
+        </member>
+        <member name="M:SCEditor.CustomMoreDrawer.updateLabelName(UnityEngine.Rect,UnityEditor.SerializedProperty,UnityEngine.GUIContent)">
+            <summary>
+            更新标签
+            </summary>
+            <param name="position"></param>
+            <param name="property"></param>
+            <param name="label"></param>
+        </member>
+        <member name="T:SCEditor.CustomVisibleDrawer">
+            <summary>
+            定义对带有 `CustomVisibleAttribute` 特性的字段的面板内容的绘制行为。
+            </summary>
+        </member>
+        <member name="M:SCEditor.CustomVisibleDrawer.updateLabelName(UnityEngine.Rect,UnityEditor.SerializedProperty,UnityEngine.GUIContent)">
+            <summary>
+            更新标签
+            </summary>
+            <param name="position"></param>
+            <param name="property"></param>
+            <param name="label"></param>
+        </member>
+        <member name="M:SCEditor.CustomDisableDrawer.updateLabelName(UnityEngine.Rect,UnityEditor.SerializedProperty,UnityEngine.GUIContent)">
+            <summary>
+            更新标签
+            </summary>
+            <param name="position"></param>
+            <param name="property"></param>
+            <param name="label"></param>
+        </member>
+        <member name="T:SCEditor.ExcelToSCParam">
+            <summary>
+            Excel文件转SCParamTable (组件库内部使用)
+            </summary>
+        </member>
+        <member name="M:SCEditor.ExcelToSCParam.GetNamespace">
+            <summary>
+            生成表格类格式
+            </summary>
+        </member>
+        <member name="M:SCEditor.ExcelToSCParam.getTableClassName(System.String)">
+            <summary>
+            根据当前环境生成vo类完整名称，sdk开发环境以Table结尾，插件环境以Vo结尾
+            </summary>
+            <param name="tableName">表格名称</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelToSCParam.getBaseType(System.String)">
+            <summary>
+            获得类型
+            </summary>
+            <param name="baseType">基类Type</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelToSCParam.createTableVo(System.String,SCEditor.ExcelTableData,System.String,System.Boolean)">
+            <summary>
+            生成指定表格vo
+            </summary>
+            <param name="sTableName">表格名称</param>
+            <param name="bOverWrite">是否覆盖已生成的vo类</param>
+        </member>
+        <member name="T:SCEditor.EExcelChangeResult">
+            <summary>
+            转换结果
+            </summary>
+        </member>
+        <member name="T:SCEditor.TExcelCore">
+            <summary>
+            Excel管理
+            </summary>
+        </member>
+        <member name="P:SCEditor.TExcelCore.sExcelPath">
+            <summary>
+            excel文件存放目录(主插件)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="F:SCEditor.TExcelCore.dExcelPlugins">
+            <summary>
+            插件Excel管理
+            </summary>
+            <typeparam name="string"></typeparam>
+            <typeparam name="TExcelPlugin"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="F:SCEditor.TExcelCore._iRunningCount">
+            <summary>
+            转换中个数
+            </summary>
+        </member>
+        <member name="F:SCEditor.TExcelCore.bInitialized">
+            <summary>
+            监听目录初始化标识
+            </summary>
+        </member>
+        <member name="F:SCEditor.TExcelCore.sMoveExcelConfigCmd">
+            <summary>
+            移动Excel配置到指定目录
+            </summary>
+        </member>
+        <member name="M:SCEditor.TExcelCore.InitExcel(System.Int32)">
+            <summary>
+            兼容旧版
+            </summary>
+            <param name="iCount"></param>
+        </member>
+        <member name="M:SCEditor.TExcelCore._moveExcelFolder">
+            <summary>
+            移动工程目录下的Excel目录到Assets/目录下，与creator同步
+            </summary>
+        </member>
+        <member name="M:SCEditor.TExcelCore.GenerateXlsxByTxt">
+            <summary>
+            将Assets\Resources\config目录下的txt配置转成excel配置，并移除原来的cfg/目录下的excel配置
+            </summary>
+        </member>
+        <member name="M:SCEditor.TExcelCore.Run(System.Action{SCEditor.EExcelChangeResult},System.String)">
+            <summary>
+            开始转换
+            </summary>
+            <param name="funCall"></param>
+            <param name="sChangeFilePath"></param>
+        </member>
+        <member name="M:SCEditor.TExcelCore.RunBuildSDK(System.Action{SCEditor.EExcelChangeResult})">
+            <summary>
+            生成SDK前的处理
+            </summary>
+            <param name="funCall"></param>
+        </member>
+        <member name="T:SCEditor.CustomSceneNameAttribute">
+            <summary>
+            <para> 场景名下拉框 </para>
+            <para> 2022年06月17日 星期五 09:31 ljf </para>
+            </summary>
+        </member>
+        <member name="T:SCEditor.CustomSceneNameDrawer">
+            <summary>
+            <para> 场景名下拉框 </para>
+            <para> 2022年06月17日 星期五 09:33 ljf </para>
+            </summary>
+        </member>
+        <member name="M:SCEditor.SDKUpdateFixer.RunReplaceCodes(System.String,System.String,System.String)">
+            <summary>
+            按规则替换脚本
+            </summary>
+            <param name="_sTargetScriptsFolder">要替换的脚本根目录</param>
+            <param name="_sRegexFile">正则规则文件路径</param>
+        </member>
+        <member name="M:SCEditor.SDKUpdateFixer.LoadRegex(System.String,System.String)">
+            <summary>
+            读出正则检测替换规则
+            </summary>
+        </member>
+        <member name="M:SCEditor.SDKUpdateFixer.ReplaceCode(System.String,System.Collections.Generic.Dictionary{System.String,System.String[]})">
+            <summary>
+             正则检测替换
+            </summary>
+            <param name="sCode">要替换的代码文本</param>
+            <param name="dRegexDict">检测替换规则</param>
+        </member>
+        <member name="T:SCEditor.ExcelToTableVo">
+            <summary>
+            Excel文件转TableVo
+            </summary>
+        </member>
+        <member name="P:SCEditor.ExcelToTableVo.sGenerateFieldTemplate">
+            <summary>
+            生成表格属性格式模板
+            </summary>
+        </member>
+        <member name="M:SCEditor.ExcelToTableVo.GetGenerateContentTemplate(System.String)">
+            <summary>
+            生成表格类格式
+            </summary>
+        </member>
+        <member name="M:SCEditor.ExcelToTableVo.GetNamespace">
+            <summary>
+            生成表格类格式
+            </summary>
+        </member>
+        <member name="M:SCEditor.ExcelToTableVo.getBaseTypeName(System.Type)">
+            <summary>
+            根据当前环境生成vo类基类名称，sdk开发环境固定以SCParam.SCDataBase为基类，插件开发环境则使用sdk已生成的基类或者SCParam.SCDataBase
+            </summary>
+            <param name="baseType">基类Type</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelToTableVo.getTableClassName(System.String)">
+            <summary>
+            根据当前环境生成vo类完整名称，sdk开发环境以Table结尾，插件环境以Vo结尾
+            </summary>
+            <param name="tableName">表格名称</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelToTableVo.getBaseType(System.String)">
+            <summary>
+            获得类型
+            </summary>
+            <param name="baseType">基类Type</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelToTableVo.Run(System.String,System.Collections.Generic.Dictionary{System.String,SCEditor.ExcelTableData},System.String,System.Boolean,System.Action{SCEditor.EExcelChangeResult})">
+            <summary>
+            开始转换
+            </summary>
+            <param name="data"></param>
+            <param name="sAimPath"></param>
+            <param name="funCall"></param>
+        </member>
+        <member name="M:SCEditor.ExcelToTableVo.createTableVo(System.String,SCEditor.ExcelTableData,System.String,System.Boolean)">
+            <summary>
+            生成指定表格vo
+            </summary>
+            <param name="sTableName">表格名称</param>
+            <param name="bOverWrite">是否覆盖已生成的vo类</param>
+        </member>
+        <member name="M:SCEditor.ExcelToTableVo._getTypeName(System.String,System.Collections.Generic.List{System.Collections.Generic.List{System.Object}},System.Int32)">
+            <summary>
+            获取表格字段类型名称，主要根据字段值判断dict与list的泛型类型
+            </summary>
+            <param name="typeName">表格里存储的类型</param>
+            <param name="lFieldValues">表格所有配置行内容</param>
+            <param name="column">表格指定第几列字段</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelToTableVo._parseDictType(System.Collections.Generic.List{System.Collections.Generic.List{System.Object}},System.Int32)">
+            <summary>
+            根据表格指定列配置的内容获取dict泛型类型
+            </summary>
+            <param name="lFieldValues">表格所有配置行内容</param>
+            <param name="column">表格指定第几列字段</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelToTableVo._parseListType(System.Collections.Generic.List{System.Collections.Generic.List{System.Object}},System.Int32)">
+            <summary>
+            根据表格指定列配置的内容获取list泛型类型
+            </summary>
+            <param name="lFieldValues">表格所有配置行内容</param>
+            <param name="column">表格指定第几列字段</param>
+            <returns></returns>
+        </member>
+        <member name="F:SCEditor.ExcelToTableVo._typeMark">
+            <summary>
+            判断dict及list泛型类型标识位
+            </summary>
+        </member>
+        <member name="M:SCEditor.ExcelToTableVo._addType(LitJson_SDK.JsonData)">
+            <summary>
+            根据dict及list字段存储的值记录存储的类型标识
+            </summary>
+            <param name="jsonData">dict或list里存储的值</param>
+        </member>
+        <member name="M:SCEditor.ExcelToTableVo._getTypeName">
+            <summary>
+            根据dict或list记录的值类型标识获取泛型的类型名称
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEncoding.GetType(System.String)">
+            <summary>
+            给定文件路径  获取文件的编码格式
+            </summary>
+        </member>
+        <member name="M:SCEditor.TEncoding.GetType(System.IO.FileStream)">
+            <summary> 
+            通过给定的文件流，判断文件的编码类型 
+            </summary> 
+            <param name="fs">文件流</param> 
+            <returns>文件的编码类型</returns> 
+        </member>
+        <member name="M:SCEditor.TEncoding.IsUTF8Bytes(System.Byte[])">
+            <summary> 
+            判断是否是不带 BOM 的 UTF8 格式 
+            </summary> 
+            <param name="data"></param> 
+            <returns></returns> 
+        </member>
+        <member name="M:SCEditor.BaseExcelToConfig.Run(System.Collections.Generic.Dictionary{System.String,SCEditor.ExcelTableData},System.String,System.Action{SCEditor.EExcelChangeResult})">
+            <summary>
+            开始转换
+            </summary>
+            <param name="data"></param>
+            <param name="sAimPath"></param>
+            <param name="funCall"></param>
+        </member>
+        <member name="T:SCEditor.ExcelToProtobuf">
+            <summary>
+            Excel文件转Protobuf
+            </summary>
+        </member>
+        <member name="M:SCEditor.ExcelToProtobuf.Run(System.Collections.Generic.Dictionary{System.String,SCEditor.ExcelTableData},System.String,System.Action{SCEditor.EExcelChangeResult})">
+            <summary>
+            开始转换
+            </summary>
+            <param name="data"></param>
+            <param name="sAimPath"></param>
+            <param name="funCall"></param>
+        </member>
+        <member name="M:SCEditor.ExcelToProtobuf._convertFieldToProtobuf(System.Collections.Generic.Dictionary{System.String,SCEditor.ExcelTableData})">
+            <summary>
+            转换字段名到pb对象
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelToProtobuf._convertTypeToProtobuf(System.Collections.Generic.Dictionary{System.String,SCEditor.ExcelTableData})">
+            <summary>
+            转换字段类型到pb对象
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelToProtobuf._convertPreToProtobuf(System.Collections.Generic.Dictionary{System.String,SCEditor.ExcelTableData})">
+            <summary>
+            转换字段属性值到pb对象
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:SCEditor.TStaticFuncs.CurTimeMillisecond">
+            <summary>
+            获取当前时间戳(毫秒)
+            </summary>
+        </member>
+        <member name="P:SCEditor.TStaticFuncs.CurTimeSecond">
+            <summary>
+            获取当前时间戳(秒)
+            </summary>
+        </member>
+        <member name="M:SCEditor.TStaticFuncs.GetCurDataTimeFormat(System.String)">
+            <summary>
+            获取当前指定格式时间
+            </summary>
+        </member>
+        <member name="M:SCEditor.TStaticFuncs.SecondsFormat(System.String,System.Int32,System.String)">
+            <summary>
+            时间格式化 00:00:00 h:m:s
+            </summary>
+            <param name="sFormat">h时: m分: s秒</param>
+            <param name="iSeconds">秒</param>
+            <param name="sFill">填充</param>
+        </member>
+        <member name="M:SCEditor.TStaticFuncs.FilterStrArray(System.String[],System.String[])">
+            <summary>
+            获取过滤后字符串数组
+            </summary>
+            <param name="source"></param>
+            <param name="lFilter"></param>
+        </member>
+        <member name="M:SCEditor.TStaticFuncs.GetTypeByAllAssembly(System.String)">
+            <summary>
+            根据类名获取对应Type
+            </summary>
+            <param name="sTypeName">类名(包括命名空间)</param>
+        </member>
+        <member name="M:SCEditor.TStaticFuncs.GetNodeChildPath(UnityEngine.Transform,UnityEngine.Transform)">
+            <summary>
+            获得节点详细路径
+            </summary>
+            <param name="nodePar">根节点</param>
+            <param name="nodeChild">子节点</param>
+        </member>
+        <member name="M:SCEditor.TStaticFuncs.ClearLineFile(System.String,System.String,System.String)">
+            <summary>
+            清理目标配置文件下的某字段
+            </summary>
+            <param name="path">文件路径</param>
+            <param name="content">删除行</param>
+            <param name="filename">文件的名字</param>
+        </member>
+        <member name="M:SCEditor.TStaticFuncs.SetOrientation">
+            <summary>
+            横竖屏设置
+            </summary>
+        </member>
+        <member name="M:SCEditor.TStaticFuncs.DOStaticFunByDll(System.String,System.String,System.Object[])">
+            <summary>
+            反射调用静态方(内部使用)
+            </summary>
+        </member>
+        <member name="M:SCEditor.TStaticFuncs.DOStaticFunByDll(System.String,System.String,System.String,System.Object[])">
+            <summary>
+            调用dll的静态方法
+            </summary>
+        </member>
+        <member name="M:SCEditor.TStaticFuncs.GetLoadDll(System.String)">
+            <summary>
+            获得加载了的dll
+            </summary>
+            <param name="sDllName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TStaticFuncs.SortVerFolder(System.String[],System.Boolean)">
+            <summary>
+            根据版本文件夹排序
+            </summary>
+            <param name="lVerFolderPath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TStaticFuncs.ToJson(System.Object)">
+            <summary>
+            对象转为string
+            </summary>
+            <param name="sData"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TStaticFuncs.SaveAssets(UnityEngine.Object)">
+            <summary>
+            保存资源
+            </summary>
+            <param name="obj"></param>
+        </member>
+        <member name="M:SCEditor.TStaticFuncs.VersionCompare(System.String,System.String)">
+            <summary>
+            版本比较 -1小于更新 0一致 1大于
+            </summary>
+            <param name="curVer">当前版本</param>
+            <param name="nextVer">需要的版本</param>
+        </member>
+        <member name="T:SCEditor.ExcelToTxt">
+            <summary>
+            Excel 文件转 txt
+            </summary>
+        </member>
+        <member name="M:SCEditor.ExcelToTxt.Run(System.Collections.Generic.Dictionary{System.String,SCEditor.ExcelTableData},System.String,System.Action{SCEditor.EExcelChangeResult})">
+            <summary>
+            开始转换
+            </summary>
+            <param name="data"></param>
+            <param name="sAimPath"></param>
+            <param name="funCall"></param>
+        </member>
+        <member name="T:SCEditor.ExcelToEnumTable">
+            <summary>
+            Excel文件转TableVo
+            </summary>
+        </member>
+        <member name="P:SCEditor.ExcelToEnumTable.sEnumTableTemplate">
+            <summary>
+            枚举模板
+            </summary>
+            <value></value>
+        </member>
+        <member name="P:SCEditor.ExcelToEnumTable.sGenerateFieldStaticTemplate">
+            <summary>
+            生成配置表Id枚举模板
+            </summary>
+        </member>
+        <member name="M:SCEditor.ExcelToEnumTable.Run(System.String,System.String,System.Collections.Generic.Dictionary{System.String,SCEditor.ExcelTableData},System.String,System.Boolean,System.Action{SCEditor.EExcelChangeResult})">
+            <summary>
+            开始转换
+            </summary>
+            <param name="data"></param>
+            <param name="sAimPath"></param>
+            <param name="funCall"></param>
+        </member>
+        <member name="M:SCEditor.ExcelToEnumTable._createEnumTableName(System.String,System.String,System.Collections.Generic.Dictionary{System.String,SCEditor.ExcelTableData})">
+            <summary>
+            生成所有表格名称枚举
+            </summary>
+        </member>
+        <member name="M:SCEditor.ExcelToEnumTable._createEnumTableId(System.Collections.Generic.List{System.String},System.Collections.Generic.Dictionary{System.String,SCEditor.ExcelTableData},System.String)">
+            <summary>
+            生成指定表格类所有Id枚举
+            </summary>
+            <param name="tableName">表格名称</param>
+        </member>
+        <member name="M:SCEditor.ExcelToEnumTable._getDesIndex(System.Collections.Generic.List{System.String})">
+            <summary>
+            获取表格里的描述字段索引，不存在描述字段则取Id字段索引
+            </summary>
+            <param name="lPropNames">表格字段名集合</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.UIEditor.GetStandardResources">
+            <summary>
+            默认资源集合
+            </summary>
+        </member>
+        <member name="P:SCEditor.UIEditor.LanguageComp">
+            <summary>
+            反射获取多语言脚本
+            </summary>
+        </member>
+        <member name="M:SCEditor.UIEditor.GetSelectedPrefabPath">
+            <summary>
+            获得选中的预制体路径
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.UIEditor.GetPrefabAssetPathAfter2017(UnityEngine.GameObject)">
+            <summary>
+            获取预制体资源路径。
+            </summary>
+            <param name="gameObject"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.MissScriptPath.RemoveMissMono">
+            <summary>
+            移除丢失脚本(场景和预制体)
+            </summary>
+        </member>
+        <member name="M:SCEditor.MissScriptPath.IsHasSceneMiss(System.String)">
+            <summary>
+            场景的root处理和脚本丢失处理
+            </summary>
+        </member>
+        <member name="M:SCEditor.MissScriptPath.RemoveGameObjectMissingScripts(UnityEngine.GameObject,System.Boolean@,System.String,System.Boolean)">
+            <summary>
+            移除丢失脚本
+            </summary>
+            <param name="go">节点对象 </param>
+        </member>
+        <member name="M:SCEditor.TPath.GetPathJson(System.String)">
+            <summary>
+            获取符合json的路径
+            <para>路径\\转化/</para>
+            </summary>
+            <param name="sPath">路径</param>
+        </member>
+        <member name="M:SCEditor.TPath.GetWindowPath(System.String)">
+            <summary>
+            获取符合window的路径
+            </summary>
+            <param name="sPath">路径</param>
+        </member>
+        <member name="M:SCEditor.TPath.EmptyDirectory(System.String)">
+            <summary>
+            清空文件夹
+            </summary>
+            <param name="dir"></param>
+        </member>
+        <member name="M:SCEditor.TPath.CleanDirectory(System.String,System.Boolean,System.String)">
+            <summary>
+            删除目标文件夹下面所有文件
+            </summary>
+            <param name="dir">移除目录</param>
+            <param name="removeSelf">移除本身文件夹</param>
+        </member>
+        <member name="M:SCEditor.TPath.CleanDirectory(System.String,System.Boolean,System.Func{System.String,System.Boolean})">
+            <summary>
+            删除目标文件夹下面所有文件
+            </summary>
+            <param name="root">目标文件夹路径</param>
+            <param name="include">包含目标文件夹</param>
+            <param name="funcFilter">过滤不删除的文件/文件夹</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TPath.ClearMetaByPath(System.String)">
+            <summary>
+            删除指定目录或文件的meta
+            </summary>
+            <param name="path"></param>
+        </member>
+        <member name="M:SCEditor.TPath.CopyDirectory(System.String,System.String,System.String,System.Boolean,System.Boolean,System.Boolean)">
+            <summary>
+            拷贝文件
+            </summary>
+            <param name="srcDir">起始文件夹</param>
+            <param name="tgtDir">目标文件夹</param>
+            <param name="sExclude">排除文件的后缀</param>
+            <param name="bOverride">是否覆盖</param>
+            <param name="bDepth">是否深度拷贝</param>
+        </member>
+        <member name="M:SCEditor.TPath.MoveDirectory(System.String,System.String)">
+            <summary>
+            拷贝文件
+            </summary>
+            <param name="srcDir">起始文件夹</param>
+            <param name="tgtDir">目标文件夹</param>
+        </member>
+        <member name="M:SCEditor.TPath.CopyFile(System.String,System.String,System.Boolean,System.Boolean)">
+            <summary>
+            拷贝文件
+            </summary>
+            <param name="srcDir">起始文件</param>
+            <param name="tgtDir">目标文件</param>
+        </member>
+        <member name="M:SCEditor.TPath.ReadFile(System.String,System.Text.Encoding)">
+            <summary>
+            读取文本
+            </summary>
+            <param name="path">目标路径</param>
+        </member>
+        <member name="M:SCEditor.TPath.WriteClearFile(System.String,System.String,System.Boolean)">
+            <summary>
+            清理写入文本数据
+            </summary>
+            <param name="path">目标路径</param>
+            <param name="content">写入内容</param>
+            <param name="line">是否另起一行写入和结束是新的一行</param>
+        </member>
+        <member name="M:SCEditor.TPath.WriteLinesFile(System.String,System.Collections.Generic.IEnumerable{System.String})">
+            <summary>
+            写入文本数据
+            </summary>
+            <param name="path">目标路径</param>
+            <param name="lContent">写入内容</param>
+        </member>
+        <member name="M:SCEditor.TPath.WriteFile(System.String,System.String,System.Boolean)">
+            <summary>
+            写入文本数据(原数据保留)
+            </summary>
+            <param name="path">目标路径</param>
+            <param name="content">写入内容</param>
+            <param name="line">是否另起一行写入和结束是新的一行</param>
+        </member>
+        <member name="M:SCEditor.TPath.Exists(System.String,System.Boolean,System.Boolean)">
+            <summary>
+            是否存在
+            </summary>
+            <param name="path">判断目录</param>
+            <param name="bCreate">是否创建</param>
+            <param name="bOnlyDirectory">是否只创建目录</param>
+        </member>
+        <member name="M:SCEditor.TPath.GetAssetsStartPath(System.String,System.String)">
+            <summary>
+            Assets开始路径或者指定裁剪
+            </summary>
+            <param name="path">要裁剪的路径</param>
+            <param name="path">自定义裁剪内容</param>
+        </member>
+        <member name="M:SCEditor.TPath.GetProjectPath(System.String)">
+            <summary>
+            获取工程路径
+            </summary>
+            <param name="path2">与工程路径进行拼接的路径</param>
+        </member>
+        <member name="M:SCEditor.TPath.GetEditorPath(System.String)">
+            <summary>
+            获取editor.dll所在目录
+            </summary>
+            <param name="path2">与所在路径进行拼接的路径</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TPath.GetPluginsPath(System.String)">
+            <summary>
+            获取插件路径
+            </summary>
+            <param name="path2">与插件路径拼接的路径</param>
+        </member>
+        <member name="M:SCEditor.TPath.IsHasDirName(System.String,System.String)">
+            <summary>
+            是否有指定目录
+            </summary>
+            <param name="path">检测路径</param>
+            <param name="sName">目录名</param>
+        </member>
+        <member name="M:SCEditor.TPath.GetPosDirName(System.String,System.String)">
+            <summary>
+            获取路径的指定目录位置路径
+            </summary>
+            <param name="path">检测路径</param>
+            <param name="sName">目录名</param>
+        </member>
+        <member name="M:SCEditor.TPath.GetParentName(System.String)">
+            <summary>
+            获取路径的父级文件夹名
+            </summary>
+            <param name="path">要获取的路径</param>
+        </member>
+        <member name="F:SCEditor.JumpWindowEditor.oTarget">
+            <summary>
+            指向的跳转组件
+            </summary>
+        </member>
+        <member name="F:SCEditor.JumpWindowEditor._propWindName">
+            <summary>
+            允许跳转的页面名称
+            </summary>
+        </member>
+        <member name="F:SCEditor.JumpWindowEditor._propOpenParam">
+            <summary>
+            页面打开参数序列化内容
+            </summary>
+        </member>
+        <member name="F:SCEditor.JumpWindowEditor._propTypeName">
+            <summary>
+            页面打开参数结构类型名称
+            </summary>
+        </member>
+        <member name="F:SCEditor.JumpWindowEditor._sWindName">
+            <summary>
+            当前选择的跳转页面名称
+            </summary>
+        </member>
+        <member name="F:SCEditor.JumpWindowEditor._oWindOpenParam">
+            <summary>
+            打开页面传递参数对象
+            </summary>
+        </member>
+        <member name="F:SCEditor.JumpWindowEditor._sWindDesc">
+            <summary>
+            页面配置说明
+            </summary>
+        </member>
+        <member name="F:SCEditor.JumpWindowEditor._arrWindNames">
+            <summary>
+            窗口界面名称数组
+            </summary>
+        </member>
+        <member name="M:SCEditor.JumpWindowEditor._changeWindName(System.String)">
+            <summary>
+            切换页面
+            </summary>
+            <param name="windName">切换后的页面名称</param>
+        </member>
+        <member name="M:SCEditor.JumpWindowEditor._updateWindOpenParamData(System.Type,System.Object)">
+            <summary>
+            序列化页面打开参数
+            </summary>
+            <param name="type"></param>
+            <param name="obj"></param>
+        </member>
+        <member name="M:SCEditor.JumpWindowEditor._addWindNameLayout">
+            <summary>
+            添加可跳转页面选择框
+            </summary>
+        </member>
+        <member name="M:SCEditor.JumpWindowEditor._addWindDescLayout">
+            <summary>
+            添加页面配置说明
+            </summary>
+        </member>
+        <member name="M:SCEditor.JumpWindowEditor._addParamLayout">
+            <summary>
+            添加页面配置选项
+            </summary>
+        </member>
+        <member name="M:SCEditor.JumpWindowEditor._initWindNames">
+            <summary>
+            初始化可跳转窗口名称数组
+            </summary>
+        </member>
+        <member name="M:SCEditor.JumpWindowEditor._isAllowPopup(System.String)">
+            <summary>
+            根据SCWindowDisplayAttribute获取窗口是否允许跳转
+            </summary>
+            <param name="className">窗口类名</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.JumpWindowEditor._getOpenParamClassType(System.String)">
+            <summary>
+            根据SCWindowDisplayAttribute获取页面打开参数Type
+            </summary>
+            <param name="winName">窗口页面名称</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.JumpWindowEditor._getAttribDesc(System.String)">
+            <summary>
+            根据SCWindowDisplayAttribute获取页面配置说明
+            </summary>
+            <param name="winName">窗口页面名称</param>
+            <returns></returns>
+        </member>
+        <member name="T:SCEditor.TMoreSDK">
+            <summary>
+            多SDK工具
+            </summary>
+        </member>
+        <member name="F:SCEditor.TMoreSDK.sOtherPluginsAssetsRootPath">
+            <summary>
+            子插件目录路径
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TMoreSDK.GetPluginNames(System.Boolean)">
+            <summary>
+            获得所有插件
+            </summary>
+            <param name="bMain">是否包括主插件，主插件为""</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TMoreSDK.GetCurSelectedPrefabKey">
+            <summary>
+            获得当前预制体的key
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.SDKUpdateHelper.GenerateCode(System.String,System.String)">
+            <summary>
+            创建临时代码文件
+            </summary>
+        </member>
+        <member name="T:SCEditor.ExcelTableData">
+            <summary>
+            Excel数据
+            </summary>
+        </member>
+        <member name="F:SCEditor.ExcelTableData.sPath">
+            <summary>
+            路径
+            </summary>
+        </member>
+        <member name="F:SCEditor.ExcelTableData.sTableName">
+            <summary>
+            表名
+            </summary>
+        </member>
+        <member name="F:SCEditor.ExcelTableData.sExcelName">
+            <summary>
+            文件名名
+            </summary>
+        </member>
+        <member name="F:SCEditor.ExcelTableData.lDesCache">
+            <summary>
+            字段说明列表
+            </summary>
+        </member>
+        <member name="F:SCEditor.ExcelTableData.lTypeCache">
+            <summary>
+            字段类型列表
+            </summary>
+        </member>
+        <member name="F:SCEditor.ExcelTableData.lFieldCache">
+            <summary>
+            字段名列表
+            </summary>
+        </member>
+        <member name="F:SCEditor.ExcelTableData.lPreCache">
+            <summary>
+            [行数据][属性值列表]
+            </summary>
+        </member>
+        <member name="T:SCEditor.ExcelReadAndWrite">
+            <summary>
+            Excel文件的读取
+            </summary>
+        </member>
+        <member name="F:SCEditor.ExcelReadAndWrite.dDefType">
+            <summary>
+            默认可以配置的类型和对应的默认值
+            </summary>
+            <value></value>
+        </member>
+        <member name="F:SCEditor.ExcelReadAndWrite._dExcelTemp">
+            <summary>
+             文件缓存
+            </summary>
+            <typeparam name="string"></typeparam>
+            <typeparam name="ExcelTableData"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite.GetPluginsFile(System.String)">
+            <summary>
+            根据插件名获得插件的数据
+            </summary>
+            <param name="sPluginsName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite.ReadFile(System.String,System.Boolean)">
+            <summary>
+            转换单个Excel配置
+            </summary>
+            <param name="sExcelPath">excel配置路径</param>
+            <param name="tableName">配置表格名称</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite.ReadFileNew(System.String)">
+            <summary>
+            转换单个Excel配置
+            </summary>
+            <param name="sExcelPath">excel配置路径</param>
+            <param name="tableName">配置表格名称</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite.WriteExcelByData(System.String,System.Collections.Generic.List{System.Collections.Generic.List{System.String}})">
+            <summary>
+            二维数组写入Excel
+            </summary>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite.WriteExcel(System.IO.FileInfo,System.Collections.Generic.IEnumerable{System.String[]})">
+            <summary>
+            数组结构转Excel文件
+            </summary>
+            <param name="fileInfo"></param>
+            <param name="arr">行,列结构的二维数组</param>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite._parseObject(System.String,System.String)">
+            <summary>
+            根据字段类型解析表格数据
+            </summary>
+            <param name="val">表格配置值</param>
+            <param name="type">值对应的类型</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite.ExcelToArray(System.IO.FileInfo)">
+            <summary>
+            Excel转数组结构(自动转换了)
+            </summary>
+            <returns>行,列结构的二维数组</returns>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite.GetExcelFiles(System.String)">
+            <summary>
+            获取Excel路径下所有Excel文件
+            </summary>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite.ExcelToArray(OfficeOpenXml.ExcelWorksheet,System.Boolean)">
+            <summary>
+            Excel转数组结构 
+            </summary>
+            <param name="sheet"></param>
+            <param name="bFix">是否自动修复</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite._checkTable(System.String,System.Collections.Generic.List{System.Collections.Generic.List{System.String}})">
+            <summary>
+            检测表格
+            </summary>
+            <param name="sTableName"></param>
+            <param name="lExcelData"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite._checkColName(System.String,System.Collections.Generic.List{System.Collections.Generic.List{System.String}},System.Collections.Generic.List{System.Int32})">
+            <summary>
+            校验字段名，删除空行，替换非法字符
+            </summary>
+            <param name="sTableName"></param>
+            <param name="lExcelData"></param>
+            <param name="lColIdx"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite._checkColType(System.String,System.Collections.Generic.List{System.Collections.Generic.List{System.String}})">
+            <summary>
+            检测字段类型
+            </summary>
+            <param name="sTableName"></param>
+            <param name="lExcelData"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite._checkColDes(System.String,System.Collections.Generic.List{System.Collections.Generic.List{System.String}})">
+            <summary>
+            描述矫正
+            </summary>
+            <param name="sTableName"></param>
+            <param name="lExcelData"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite._getValByColIdx(System.Collections.Generic.List{System.Collections.Generic.List{System.String}},System.Int32,System.Collections.Generic.List{System.Int32})">
+            <summary>
+            根据位置索引获得数据
+            </summary>
+            <param name="lExcelData"></param>
+            <param name="iRow"></param>
+            <param name="lColIdx"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.ExcelReadAndWrite._checkTableData(System.String,System.Collections.Generic.List{System.Collections.Generic.List{System.String}},System.Collections.Generic.List{System.Int32},System.Collections.Generic.List{System.Collections.Generic.List{System.Object}})">
+            <summary>
+            表格数据矫正和解析
+            </summary>
+            <param name="sTableName"></param>
+            <param name="lExcelData"></param>
+            <param name="lColIdx"></param>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="T:SCEditor.CustomStringListDrawer">
+            <summary>
+            定义对带有 `CustomStringListAttribute` 特性的字段的面板内容的绘制行为。
+            </summary>
+        </member>
+        <member name="T:SCEditor.CustomTableDrawer">
+            <summary>
+            定义对带有 `CustomTableAttribute` 特性的字段的面板内容的绘制行为。
+            </summary>
+        </member>
+        <member name="T:SCEditor.EInitialize">
+            <summary>
+            <para>class 编辑器初始化</para>
+            <para>version 2021.08.23 ljf</para>
+            </summary>
+        </member>
+        <member name="F:SCEditor.EInitialize._precompiledAssemblyToReimport">
+            <summary>
+            添加您想要重新导入的程序集
+            </summary>
+        </member>
+        <member name="F:SCEditor.EInitialize._initialReloadDoneKey">
+            <summary>
+            临时存储的key
+            </summary>
+        </member>
+        <member name="F:SCEditor.EInitialize.sComEditorFolderPath">
+            <summary>
+            公共的打包工具的地址
+            </summary>
+        </member>
+        <member name="M:SCEditor.EInitialize.ResetBundleVersion">
+            <summary>
+            重置构建版本号
+            </summary>
+        </member>
+        <member name="M:SCEditor.EInitialize.DeferredReimport">
+            <summary>
+            更新重新导入dll
+            </summary>
+        </member>
+        <member name="M:SCEditor.EInitialize.InvokeNoParam``1(System.String,System.String)">
+            <summary>
+            反射调用sdk方法  SC.sc的方法
+            </summary>
+            <param name="methodName">方法名  如 get_package</param>
+            <param name="subMethod">子方法名 GetSdkVer</param>
+            <typeparam name="T">返回类型</typeparam>
+        </member>
+        <member name="M:SCEditor.EInitialize.InvokeWithParam``1(System.String,System.String,System.Object[])">
+            <summary>
+            反射调用sdk方法  SC.sc的方法
+            </summary>
+            <param name="methodName">方法名  如 get_package</param>
+            <param name="subMethod">子方法名 GetSdkVer</param>
+            <param name="args">参数</param>
+            <typeparam name="T">返回类型</typeparam>
+        </member>
+        <member name="M:SCEditor.EInitialize.InvokeNoParam(System.String,System.String)">
+            <summary>
+            反射调用sdk方法  SC.sc的方法
+            </summary>
+            <param name="methodName">方法名  如 get_package</param>
+            <param name="subMethod">子方法名 GetSdkVer</param>
+            <typeparam name="T">返回类型</typeparam>
+        </member>
+        <member name="M:SCEditor.EInitialize.InvokeWithParam(System.String,System.String,System.Object[])">
+            <summary>
+            反射调用sdk方法  SC.sc的方法
+            </summary>
+            <param name="methodName">方法名  如 get_package</param>
+            <param name="subMethod">子方法名 GetSdkVer</param>
+            <param name="args">参数</param>
+        </member>
+        <member name="M:SCEditor.EInitialize.InvokeMethod``1(System.String,System.Object[])">
+            <summary>
+            反射调用sdk方法  SC.sc的方法
+            </summary>
+            <param name="methodName">方法名  如 get_package</param>
+            <param name="subMethod">子方法名 GetSdkVer</param>
+            <param name="args">参数</param>
+        </member>
+        <member name="M:SCEditor.Log.debug(System.Object,System.Int32)">
+            <summary>
+            颜色输出
+            </summary>
+            <param name="sDes"></param>
+            <param name="iLevel"></param>
+        </member>
+        <member name="T:SCEditor.TEditorRuntimeData">
+            <summary>
+            编辑器数据管理(主要是一些临时数据)
+            </summary>
+        </member>
+        <member name="F:SCEditor.TEditorRuntimeData._dWindConfig">
+            <summary>
+            窗口界面配置数据
+            </summary>
+        </member>
+        <member name="M:SCEditor.TEditorRuntimeData.GetAllWindConfig">
+            <summary>
+            获得所有配置表
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEditorRuntimeData.GetWindowConfig(System.String)">
+            <summary>
+            获取指定界面配置数据
+            </summary>
+            <param name="winName">窗口界面名称</param>
+            <returns></returns>
+        </member>
+        <member name="M:SCEditor.TEditorRuntimeData.GetWindowConfigByPath(System.String)">
+            <summary>
+            根据资源路径找到对应的配置
+            </summary>
+            <param name="sPath"></param>
+            <returns></returns>
+        </member>
+        <member name="T:SCTriggerGraph.TriggerGraph_Node">
+            <summary>
+            节点基类
+            </summary>
+        </member>
+        <member name="P:SCTriggerGraph.TriggerGraph_Node.nodeSize">
+            <summary>
+            节点大小（目前只有宽度有用）
+            </summary>
+        </member>
+        <member name="P:SCTriggerGraph.TriggerGraph_Node.lRightTypes">
+            <summary>
+            右边允许连线的节点类型
+            </summary>
+        </member>
+        <member name="P:SCTriggerGraph.TriggerGraph_Node.lLeftTypes">
+            <summary>
+            左边允许连线的节点类型
+            </summary>
+        </member>
+        <member name="F:SCTriggerGraph.TriggerGraph_Node.m_yAxisWeight">
+            <summary>
+            y轴位置权重值
+            </summary>
+        </member>
+        <member name="F:SCTriggerGraph.TriggerGraph_Node._depth">
+            <summary>
+            嵌套深度
+            </summary>
+        </member>
+        <member name="F:SCTriggerGraph.TriggerGraph_Node._lNodes_right">
+            <summary>
+            右边连接的节点列表
+            </summary>
+        </member>
+        <member name="M:SCTriggerGraph.TriggerGraph_Node.OnUserUndoRedo">
+            <summary>
+            当用户撤销/重做时
+            </summary>
+        </member>
+        <member name="M:SCTriggerGraph.TriggerGraph_Node.BindBindableElement(UnityEngine.UIElements.BindableElement,UnityEngine.UIElements.VisualElement,UnityEditor.SerializedProperty)">
+            <summary>
+            绑定一个可序列化的字段到虚拟GUI元素
+            </summary>
+            <param name="field">GUI元素</param>
+            <param name="node">虚拟GUI所属虚拟元素</param>
+            <param name="property">要绑定的字段</param>
+        </member>
+        <member name="M:SCTriggerGraph.TriggerGraph_Node.IMGUIField(UnityEditor.SerializedProperty)">
+            <summary>
+            将GUILayout转成虚拟元素
+            </summary>
+        </member>
+        <member name="T:SCSDKBtns_Out">
+            <summary>
+            导出给插件使用的菜单按键
+            </summary>
+        </member>
+        <member name="T:SCEditor_Update_Temp.SDKUpdateVersionFixer">
+            <summary>
+            升级步骤文件，独立脚本，发布到demo时(DemoExport)动态修改和拷贝过去(升级核心代码)
+            包括升级前处理，升级后处理
+            可以使用 SCEditor_Build 的函数 SCEditor_Build必须不报错
+            </summary>
+        </member>
+        <member name="F:SCEditor_Update_Temp.SDKUpdateVersionFixer.sOldSDKVer">
+            <summary>
+            当前项目的原始版本(升级时会先动态修改)
+            </summary>
+        </member>
+        <member name="F:SCEditor_Update_Temp.SDKUpdateVersionFixer.sAimSDKVer">
+            <summary>
+            要升级的目标脚本(发布demo时会动态修改)
+            </summary>
+        </member>
+        <member name="F:SCEditor_Update_Temp.SDKUpdateVersionFixer.sDemoPath">
+            <summary>
+            目标demo地址
+            </summary>
+            <value></value>
+        </member>
+        <member name="F:SCEditor_Update_Temp.SDKUpdateVersionFixer.sSelfPath">
+            <summary>
+            当前脚本地址
+            </summary>
+        </member>
+        <member name="F:SCEditor_Update_Temp.SDKUpdateVersionFixer.sSelfDemoPath">
+            <summary>
+            当前脚本地址对应的demo地址
+            </summary>
+        </member>
+        <member name="P:SCEditor_Update_Temp.SDKUpdateVersionFixer.sCurSDKVer">
+            <summary>
+            当前项目SDK版本
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="F:SCEditor_Update_Temp.SDKUpdateVersionFixer.bAutoUpdate">
+            <summary>
+            是否自动升级 发布时需要动态设置为true
+            </summary>
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer.UpdateProcess">
+            <summary>
+            demo和开发工程不生效
+            </summary>
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer._beforeUpdate">
+            <summary>
+            根据版本信息，执行升级前的操作，例如拷贝依赖的dll等，要注意版本的管理和兼容
+            </summary>
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer._delSelfAutoUpdate">
+            <summary>
+            删除本脚本的自动更新功能
+            </summary>
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer.WaitImportResEnd(SCEditor_Build.TEBWaitEditor.WaitData)">
+            <summary>
+            等待导入资源完成
+            </summary>
+            <param name="dataWait"></param>
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer.WaitAllEnd(SCEditor_Build.TEBWaitEditor.WaitData)">
+            <summary>
+            升级完成
+            </summary>
+            <param name="dataWait"></param>
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer._importOtherPlugins">
+            <summary>
+            导入第三方插件(增量添加)
+            </summary>
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer._importEditorDll">
+            <summary>
+            导入SCEditor.Dll
+            </summary>
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer._importSDKDll">
+            <summary>
+            导入 SCSDK.Dl
+            </summary>
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer._versionAPIReplace">
+            <summary>
+            API替换
+            </summary>
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer.RunReplaceCodes(System.String,System.String,System.String)">
+            <summary>
+            按规则替换脚本
+            </summary>
+            <param name="_sTargetScriptsFolder">要替换的脚本根目录</param>
+            <param name="_sRegexFile">正则规则文件路径</param>
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer.LoadRegex(System.String,System.String)">
+            <summary>
+            读出正则检测替换规则
+            </summary>
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer.ReplaceCode(System.String,System.Collections.Generic.Dictionary{System.String,System.String[]})">
+            <summary>
+             正则检测替换
+            </summary>
+            <param name="sCode">要替换的代码文本</param>
+            <param name="dRegexDict">检测替换规则</param>
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer.GetType(System.String)">
+            <summary>
+            给定文件路径  获取文件的编码格式
+            </summary>
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer.GetType(System.IO.FileStream)">
+            <summary> 
+            通过给定的文件流，判断文件的编码类型 
+            </summary> 
+            <param name="fs">文件流</param> 
+            <returns>文件的编码类型</returns> 
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer.IsUTF8Bytes(System.Byte[])">
+            <summary> 
+            判断是否是不带 BOM 的 UTF8 格式 
+            </summary> 
+            <param name="data"></param> 
+            <returns></returns> 
+        </member>
+        <member name="M:SCEditor_Update_Temp.SDKUpdateVersionFixer.CloseSDKUpdateWindow">
+            <summary>
+            关闭SDKUpdate窗口
+            </summary>
+        </member>
+        <member name="M:RejectedGames.PlayerPrefsWindow.InitPlayerPrefs">
+            <summary>
+            显示玩家缓存窗口
+            </summary>
+        </member>
+        <member name="M:RejectedGames.PlayerPrefsWindow.GetAllMacKeys">
+            <summary>
+            On Mac OS X PlayerPrefs are stored in ~/Library/Preferences folder, in a file named unity.[company name].[product name].plist, where company and product names are the names set up in Project Settings. The same .plist file is used for both Projects run in the Editor and standalone players. 
+            </summary>
+        </member>
+        <member name="M:RejectedGames.PlayerPrefsWindow.GetAllWindowsKeys">
+            <summary>
+            On Windows, PlayerPrefs are stored in the registry under HKCU\Software\[company name]\[product name] key, where company and product names are the names set up in Project Settings.
+            </summary>
+        </member>
+        <member name="T:TableLinkerDrawer">
+            <summary>
+            表格关联类型<seealso cref="T:SC.Comp.SCTableBinder.TableSelector"></seealso>自定义界面
+            </summary>
+        </member>
+        <member name="M:TableLinkerDrawer.OnTableDataUpdate">
+            <summary>
+            本地表格数据更新事件
+            </summary>
+        </member>
+        <member name="T:CustomDropdownItem">
+            <summary>
+            自定义下拉搜索选项
+            </summary>
+        </member>
+        <member name="T:TableBinderEditor.TableBinderCustomEditor">
+            <summary>
+            表格绑定组件自定义界面
+            </summary>
+        </member>
+        <member name="P:TableBinderEditor.TableBinderCustomEditor.tableStructInfoCache">
+            <summary>
+            表格结构数据缓存
+            </summary>
+        </member>
+        <member name="F:TableBinderEditor.TableBinderCustomEditor.lColWidths">
+            <summary>
+            每列宽度
+            </summary>
+        </member>
+        <member name="F:TableBinderEditor.TableBinderCustomEditor.tableData">
+            <summary>
+            当前表格JsonData
+            </summary>
+        </member>
+        <member name="F:TableBinderEditor.TableBinderCustomEditor.tableFieldType">
+            <summary>
+            表格字段类型字典(字段名,类型名)
+            </summary>
+        </member>
+        <member name="F:TableBinderEditor.TableBinderCustomEditor.tableFieldDesc">
+            <summary>
+            表格字段描述字典(字段名,描述)
+            </summary>
+        </member>
+        <member name="F:TableBinderEditor.TableBinderCustomEditor.rowData">
+            <summary>
+            当前行JsonData
+            </summary>
+        </member>
+        <member name="F:TableBinderEditor.TableBinderCustomEditor.rowDataShadow">
+            <summary>
+            影子行JsonData
+            </summary>
+        </member>
+        <member name="F:TableBinderEditor.TableBinderCustomEditor.sMainTableName">
+            <summary>
+            当前表格名
+            </summary>
+        </member>
+        <member name="F:TableBinderEditor.TableBinderCustomEditor.sMainKeyName">
+            <summary>
+            当前行id名
+            </summary>
+        </member>
+        <member name="F:TableBinderEditor.TableBinderCustomEditor.dNodeBindListMap">
+            <summary>
+            节点绑定数组UI字典(字段名,UI数组)
+            </summary>
+        </member>
+        <member name="F:TableBinderEditor.TableBinderCustomEditor.dValueListMap">
+            <summary>
+            list类型单元格字段字典(字段名,UI数组)
+            </summary>
+        </member>
+        <member name="F:TableBinderEditor.TableBinderCustomEditor.lDirtyKeys">
+            <summary>
+            字段脏数据列表
+            </summary>
+        </member>
+        <member name="F:TableBinderEditor.TableBinderCustomEditor.bWaitForTableDataUpdate">
+            <summary>
+            等待本地表格数据更新状态
+            </summary>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.OnTableDataUpdate">
+            <summary>
+            本地表格数据刷新事件
+            </summary>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.InitNodeBinderList">
+            <summary>
+            初始化节点绑定数组
+            </summary>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.DrawValueCell(System.String,LitJson_SDK.JsonData,System.Boolean@,System.Boolean@)">
+            <summary>
+            绘制Value单元格
+            </summary>
+            <param name="key">key值</param>
+            <param name="value">Value值</param>
+            <param name="bBindValid">是否可以绑定到节点</param>
+            <param name="bDirtyKey">是否有改动</param>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.getEleList(UnityEditor.SerializedObject,System.String)">
+            <summary>
+            获取子元素数组UI
+            </summary>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.OverrideRowData(LitJson_SDK.JsonData@,LitJson_SDK.JsonData@)">
+            <summary>
+            覆盖Inspector面板改动
+            </summary>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.OnTableChanged(System.String)">
+            <summary>
+            表格切换
+            </summary>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.RefreshTableData">
+            <summary>
+            更新表格数据
+            </summary>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.OnTableMainKeyChanged(System.String)">
+            <summary>
+            表格id切换
+            </summary>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.RefreshRowData(System.Boolean)">
+            <summary>
+            更新id数据
+            </summary>
+            <param name="bIsInit">是否是初始化调用</param>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.SaveToFile">
+            <summary>
+            修改表格行
+            </summary>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.AddToFile">
+            <summary>
+            添加表格行
+            </summary>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.CommentToFile">
+            <summary>
+            注释表格行
+            </summary>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.SaveToExcel(System.IO.FileInfo)">
+            <summary>
+            修改Excel行
+            </summary>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.AddToExcel(System.IO.FileInfo)">
+            <summary>
+            添加Excel行
+            </summary>
+        </member>
+        <member name="M:TableBinderEditor.TableBinderCustomEditor.CommentToExcel(System.IO.FileInfo)">
+            <summary>
+            注释Excel行
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2868f28edef576b458d32fa07473b558, type: 3}
+  m_Name: BoostHolder
+  m_EditorClassIdentifier: 
+  slots:
+  - name: BOOST_HEAL
+    desc: BOOST_HEAL_DESC
+    type: 0
+    cost: 1000
+    icon: {fileID: 21300000, guid: 18f33f1b2288f2a488cebd75d7b7efa2, type: 3}
+    value: 0.6
+  - name: BOOST_RELAOD
+    desc: BOOST_RELAOD_DESC
+    type: 1
+    cost: 1500
+    icon: {fileID: 21300000, guid: f0e79aff161931348b8717ddbdc97940, type: 3}
+    value: 0.5
+  - name: BOOST_DAMAGE
+    desc: BOOST_DAMAGE_DESC
+    type: 2
+    cost: 1250
+    icon: {fileID: 21300000, guid: 658dc50818c65ca4a8a979ec1b0dcd8d, type: 3}
+    value: 1.5

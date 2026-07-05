@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7a996c492705604889e78d95815b589, type: 3}
+  m_Name: SoundHolder
+  m_EditorClassIdentifier: 
+  soundPacks:
+  - key: Music
+    isMusic: 1
+    sounds:
+    - clip: {fileID: 8300000, guid: 8e0e19f985980d6499dd64c8f2525ab3, type: 3}
+      volume: 0.1
+  - key: Upgrade
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: 2ae30009647e8bf4bbcbc9ea038cc830, type: 3}
+      volume: 0.4
+  - key: UIClick
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: 5de09292f0fcf0143afdcc5bcdac0822, type: 3}
+      volume: 0.9
+  - key: UIBuy
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: 2ae30009647e8bf4bbcbc9ea038cc830, type: 3}
+      volume: 0.4
+  - key: UIMoney
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: 947cde77b9b838e418bf9a478c8beb55, type: 3}
+      volume: 0.3
+    - clip: {fileID: 8300000, guid: 608f6f4bc5fd9824f815ee25caf1ae83, type: 3}
+      volume: 0.3
+    - clip: {fileID: 8300000, guid: 54053275755086a4d9b1a4fd45d7f647, type: 3}
+      volume: 0.3
+    - clip: {fileID: 8300000, guid: 5ffcb5d6daec0194f8e9986ec905c4af, type: 3}
+      volume: 0.3
+    - clip: {fileID: 8300000, guid: 76185d8b98327d5438a19b3431ed2d43, type: 3}
+      volume: 0.3
+  - key: UIMoneyLong
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: 37396b6263d473d40a560ba78080bb20, type: 3}
+      volume: 0.2
+  - key: Fail
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: 794265f594a83ac439f975fe5351a8cf, type: 3}
+      volume: 0.5
+    - clip: {fileID: 8300000, guid: fcf69789f3969544699cc954ddcaa8f9, type: 3}
+      volume: 0.5
+  - key: Win
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: 4e9598f1e58d7a04191a6430ac428a99, type: 3}
+      volume: 0.5
+    - clip: {fileID: 8300000, guid: c479bf60d7388e943a56e50f6a5d5299, type: 3}
+      volume: 0.5
+    - clip: {fileID: 8300000, guid: ed022a0a3c2095442ae48fb0fa8c4c05, type: 3}
+      volume: 0.5
+  - key: Death_Add
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: b3136b979d4162d45b89b31c59a8c561, type: 3}
+      volume: 0.75
+    - clip: {fileID: 8300000, guid: 949f67f788dfe754c8012d8136a48794, type: 3}
+      volume: 0.75
+    - clip: {fileID: 8300000, guid: 6c282c3b25ea41c43b8bd46e27c0d0cf, type: 3}
+      volume: 0.75
+    - clip: {fileID: 8300000, guid: a1827a01b1c4fd94ab2059e286a1df75, type: 3}
+      volume: 0.75
+  - key: Death
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: 34a76ee9ea177304a8225b53cb7cf12d, type: 3}
+      volume: 1
+    - clip: {fileID: 8300000, guid: 40ebcd5ec9d537b47b719753a5a74461, type: 3}
+      volume: 1
+  - key: Shoot
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: a1ae3a0d821bfc147a009b7509fd1e95, type: 3}
+      volume: 0.75
+    - clip: {fileID: 8300000, guid: 1ea8c840fcc5b4143b78d55b87e49535, type: 3}
+      volume: 0.75
+    - clip: {fileID: 8300000, guid: 3e54cb527cb29e2469de73e7e33e9eef, type: 3}
+      volume: 0.75
+  - key: Hurt
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: f727fa6417dcb0f4b83927b0b5bf474b, type: 3}
+      volume: 0.25
+    - clip: {fileID: 8300000, guid: a910adcc0994edf49b407a3ba699f98d, type: 3}
+      volume: 0.25
+    - clip: {fileID: 8300000, guid: c462baf34b6815b46876f729876afa84, type: 3}
+      volume: 0.25
+    - clip: {fileID: 8300000, guid: 9cf15865d63c3f34da1053a8446dea95, type: 3}
+      volume: 0.25
+  - key: Reload
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: 41cc69e9f0276af4b8dff158f05e4c86, type: 3}
+      volume: 0.3
+  - key: Movement
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: 63815533f51a85a498b1a797482451c9, type: 3}
+      volume: 0.5
+  - key: TowerRotation
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: 2605be8488fab0243af484977b7b718d, type: 3}
+      volume: 0.25
+  - key: OpenNewTank
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: 05ecb11e12cbe384da651839d1f2e269, type: 3}
+      volume: 0.25
+  - key: Ability
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: cd785f87536011f46abd28c38fe6c750, type: 3}
+      volume: 0.25
+    - clip: {fileID: 8300000, guid: 90be8a8465c54424aad03ccc8a37cb4a, type: 3}
+      volume: 0.25
+    - clip: {fileID: 8300000, guid: a5c62e08d8d4f364c9c72f356511d4b2, type: 3}
+      volume: 0.25
+  - key: Powerup
+    isMusic: 0
+    sounds:
+    - clip: {fileID: 8300000, guid: 28d47b9eac0fd3c44bce51516b479ba1, type: 3}
+      volume: 1

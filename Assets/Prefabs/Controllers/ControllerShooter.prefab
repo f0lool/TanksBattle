@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2644537635434529030
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5721397004585780305}
+  - component: {fileID: 8000661229702944261}
+  - component: {fileID: 3743178078234212965}
+  m_Layer: 0
+  m_Name: ControllerShooter
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5721397004585780305
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2644537635434529030}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8000661229702944261
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2644537635434529030}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24b132499f22845478bc4d83be20c040, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetPercent: 0.9
+  autoFinish: 1
+  appearDelay: 0.2
+  hideDelay: 0.2
+  inputScale: 0.75
+  cam: {fileID: 0}
+  subCams: []
+  teleport: 0
+  waitCamera: 1
+  levelType: 0
+  inputScopeScale: 0.75
+  timeToCast: 0.1
+  canKillCamera: 1
+  damageTimeScale: 1
+  inAlarm: 0
+  alwaysDamage: 1
+  building: {fileID: 0}
+  affectTargets: []
+  spawnPoints: []
+  buildingTarget: {fileID: 0}
+--- !u!114 &3743178078234212965
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2644537635434529030}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcdcf2fdc343cb645b82c7b339273440, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  controller: {fileID: 8000661229702944261}
+  action: 0
+  toState: 1

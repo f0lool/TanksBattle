@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d3478f8b44e60d46baf1a9a2cfa2f34, type: 3}
+  m_Name: CharacterData
+  m_EditorClassIdentifier: 
+  slots:
+  - name: ENTRY
+    character: {fileID: 96203329537946285, guid: 80905d86e6cd5174d9c39eefc72eaab7,
+      type: 3}
+    cannon: {fileID: 4669585130345650098, guid: 63486b5bc0cd05f42a38fe7ec11c4bae,
+      type: 3}
+    characterCost: 0
+    maxLevel: 10
+    health: {x: 100, y: 184}
+    damage: {x: 50, y: 78}
+    reload: {x: 5, y: 3.2}
+    upgradeCost: 50
+    viewPosition: {x: 0, y: -1.1, z: 0}
+    viewRotation: {x: 0, y: 0.70710677, z: 0, w: 0.70710677}
+    pointPosition: {x: 0, y: 0, z: 7.5}
+    crosshair:
+    - {fileID: 21300000, guid: 70784569d6e099341b3d386a9c48858a, type: 3}
+    - {fileID: 21300000, guid: 3a590b988a57eae408ffcbf9aa6ca95a, type: 3}
+  - name: BEGINNER
+    character: {fileID: 9194546626049110876, guid: 160456348542ae94097492dd8f5a1094,
+      type: 3}
+    cannon: {fileID: 8766745675149768742, guid: 169d482afe2f28342a9d13ddf23a1ca7,
+      type: 3}
+    characterCost: 500
+    maxLevel: 10
+    health: {x: 160, y: 295}
+    damage: {x: 150, y: 233}
+    reload: {x: 4, y: 3}
+    upgradeCost: 50
+    viewPosition: {x: 0, y: -1.1, z: 0}
+    viewRotation: {x: 0, y: 0.70710677, z: 0, w: 0.70710677}
+    pointPosition: {x: 0, y: 0, z: 7.5}
+    crosshair:
+    - {fileID: 21300000, guid: 70784569d6e099341b3d386a9c48858a, type: 3}
+    - {fileID: 21300000, guid: 18611dfc1b60bc94680a4091883c9bcb, type: 3}
+  - name: PRO
+    character: {fileID: 2961365323260675666, guid: 07561734a0380f04cbcbfc82978ee368,
+      type: 3}
+    cannon: {fileID: 5680707245109498421, guid: 8df4b3b4d1a019047abf31acae5ed5ed,
+      type: 3}
+    characterCost: 1000
+    maxLevel: 10
+    health: {x: 250, y: 460}
+    damage: {x: 100, y: 155}
+    reload: {x: 2.5, y: 1.6}
+    upgradeCost: 50
+    viewPosition: {x: 0, y: -1.1, z: 0}
+    viewRotation: {x: 0, y: 0.70710677, z: 0, w: 0.70710677}
+    pointPosition: {x: 0, y: 0, z: 7.5}
+    crosshair:
+    - {fileID: 21300000, guid: 98d0d5afe17bfd94d8435881cfda9403, type: 3}
+    - {fileID: 21300000, guid: fae21a8d0db39864bbfbdfc924140af4, type: 3}
+  - name: MASTER
+    character: {fileID: 6277141914614739583, guid: b0281bf6c338211498c8ac642e9ffc7b,
+      type: 3}
+    cannon: {fileID: 314104262239982575, guid: fa06d7c6d29edfc4d81d832c2722f2af, type: 3}
+    characterCost: 1500
+    maxLevel: 10
+    health: {x: 400, y: 735}
+    damage: {x: 250, y: 388}
+    reload: {x: 3, y: 2}
+    upgradeCost: 50
+    viewPosition: {x: 0, y: -1.1, z: 0}
+    viewRotation: {x: 0, y: 0.70710677, z: 0, w: 0.70710677}
+    pointPosition: {x: 0, y: 0, z: 7.5}
+    crosshair:
+    - {fileID: 21300000, guid: 9d2f14c558aee0649bdbc0ca4ee3cd61, type: 3}
+    - {fileID: 21300000, guid: e0b7a8f98bbec9f40b637b17c2bcffcd, type: 3}
+  - name: LEGEND
+    character: {fileID: 7619975116180313250, guid: ea2b059502d390441a95593da41df586,
+      type: 3}
+    cannon: {fileID: 5735154055803664402, guid: 9516c71585f6e224cb87f93d55578d76,
+      type: 3}
+    characterCost: 2000
+    maxLevel: 10
+    health: {x: 600, y: 1100}
+    damage: {x: 300, y: 400}
+    reload: {x: 3, y: 1}
+    upgradeCost: 50
+    viewPosition: {x: 0, y: -1.1, z: 0}
+    viewRotation: {x: 0, y: 0.70710677, z: 0, w: 0.70710677}
+    pointPosition: {x: 0, y: 0, z: 7.5}
+    crosshair:
+    - {fileID: 21300000, guid: 98d0d5afe17bfd94d8435881cfda9403, type: 3}
+    - {fileID: 21300000, guid: 06faac21ffa18f3489c9b5e8cd51bb26, type: 3}
+  - name: SECRET
+    character: {fileID: 7619975116180313250, guid: 183500c62efa721429926d6e18305cae,
+      type: 3}
+    cannon: {fileID: 5735154055803664402, guid: e580ca7fdf078cd45b12ecfdd39f7f46,
+      type: 3}
+    characterCost: 3000
+    maxLevel: 10
+    health: {x: 800, y: 1100}
+    damage: {x: 350, y: 400}
+    reload: {x: 5, y: 3}
+    upgradeCost: 350
+    viewPosition: {x: 0, y: -1.1, z: 0}
+    viewRotation: {x: 0, y: 0.70710677, z: 0, w: 0.70710677}
+    pointPosition: {x: 0, y: 0, z: 7.5}
+    crosshair:
+    - {fileID: 21300000, guid: 98d0d5afe17bfd94d8435881cfda9403, type: 3}
+    - {fileID: 21300000, guid: 06faac21ffa18f3489c9b5e8cd51bb26, type: 3}
+  - name: MYTHICAL
+    character: {fileID: 7619975116180313250, guid: f70e7a0bdb5843e48ab74ae10b05ca97,
+      type: 3}
+    cannon: {fileID: 5735154055803664402, guid: 81be416a78287eb48b6032710af059d5,
+      type: 3}
+    characterCost: 4250
+    maxLevel: 10
+    health: {x: 1000, y: 1300}
+    damage: {x: 400, y: 400}
+    reload: {x: 4, y: 2.6}
+    upgradeCost: 500
+    viewPosition: {x: 0, y: -1.1, z: 0}
+    viewRotation: {x: 0, y: 0.70710677, z: 0, w: 0.70710677}
+    pointPosition: {x: 0, y: 0, z: 7.5}
+    crosshair:
+    - {fileID: 21300000, guid: 98d0d5afe17bfd94d8435881cfda9403, type: 3}
+    - {fileID: 21300000, guid: 06faac21ffa18f3489c9b5e8cd51bb26, type: 3}
+  - name: UNSTOPPABLE
+    character: {fileID: 7619975116180313250, guid: 8661f027555ed044fa74500c406408e1,
+      type: 3}
+    cannon: {fileID: 5735154055803664402, guid: c099dd0058eb5444da0188cd658ad078,
+      type: 3}
+    characterCost: 5000
+    maxLevel: 10
+    health: {x: 1200, y: 1400}
+    damage: {x: 450, y: 500}
+    reload: {x: 3.8, y: 2.4}
+    upgradeCost: 750
+    viewPosition: {x: 0, y: -1.1, z: 0}
+    viewRotation: {x: 0, y: 0.70710677, z: 0, w: 0.70710677}
+    pointPosition: {x: 0, y: 0, z: 7.5}
+    crosshair:
+    - {fileID: 21300000, guid: 98d0d5afe17bfd94d8435881cfda9403, type: 3}
+    - {fileID: 21300000, guid: 06faac21ffa18f3489c9b5e8cd51bb26, type: 3}

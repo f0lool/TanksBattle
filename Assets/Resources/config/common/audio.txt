@@ -1,0 +1,9 @@
+音乐ID	说明	音乐类型（1背景音乐，2音效）	音乐路径	音量	重叠间隔（s秒p百分比0~1）
+string	string	int	string	float	string
+id	des	type	path	volume	interval
+FlyCoinSound	飞金币声音	2	sc-sdk/audio/FlyCoinSound	1	1p
+fx_CoinAdd	增加金币声音	2	sc-sdk/audio/fx_CoinAdd	1	1p
+FlyGemsSound	飞钻石声音	2	sc-sdk/audio/FlyGemsSound	1	1p
+fx_DiamondsAdd	增加钻石声音	2	sc-sdk/audio/fx_DiamondsAdd	1	1p
+DefaultBtnClicked	默认按钮按下	2	sc-sdk/audio/click	0.3	1p
+BGM	默认按钮按下	1	sc-sdk/audio/bgm	0.15	1p

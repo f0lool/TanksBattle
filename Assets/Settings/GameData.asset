@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 348176d60dbda0346aaa191239b5abd1, type: 3}
+  m_Name: GameData
+  m_EditorClassIdentifier: 
+  startMoney: 0
+  moneyForEnemy: 50
+  scopeReturnDelay: 0.8
+  killCameraDuration: 1.5
+  baseTimeToDamagePlayer: 3
+  moveAfterDisableMovement: 0
+  levelsForBoss: 12
+  uiBoostCount: 3
+  gameShowPvpAfterLevel: 13
+  uiScreenWidthPercentToDrag: 0.65
+  maxBounceCount: 3
+  gravityScale: 1
+  inputScale: 1
+  inputRotationScale: 100
+  inputScopeRotationScale: 40
+  doubleClickScopeControl: 0
+  minInputDeltaToDrag: 1.5
+  inputDistToContinue: 150
+  characterCountToChangeTargetUI: 5
+  enableTutorial: 1
+  enableCursor: 0
+  cursorAnimDurationScale: 1
+  enableLazyCursor: 0
+  lazyCursorUseLerp: 1
+  lazyCursorSpeed: 5
+  rocketReloadTime: 15
+  opponents: {fileID: 11400000, guid: 2fb1f3da068b9164180dbbdeef3a3e79, type: 2}
+  UIColor: {r: 1, g: 0.96301955, b: 0.05699998, a: 1}
+  UITitleColor: {r: 1, g: 0.39729908, b: 0.058823526, a: 1}

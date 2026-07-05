@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: acbf403367276c84c9f668f148446e88, type: 3}
+  m_Name: PowerupData
+  m_EditorClassIdentifier: 
+  actives:
+  - type: 0
+    count: 0
+  slots:
+  - type: 0
+    name: POWERUP_HEALTH
+    desc: POWERUP_HEALTH_DESC
+    icon: {fileID: 21300000, guid: 1ab5cee049edce9408d6c247bd2c637b, type: 3}
+    power: 0.25
+    prefab: {fileID: 4163071480991137369, guid: de6fd6b952e9a6c4b8cbc729a87c8343,
+      type: 3}
+    effect: {fileID: 2767812331028347578, guid: 33c9ff2ef4de74e4e8061fe4078e9b12,
+      type: 3}
+  - type: 1
+    name: POWERUP_DAMAGE
+    desc: POWERUP_DAMAGE_DESC
+    icon: {fileID: 21300000, guid: 99dc4a1e6b17f184aabb87b426320bfb, type: 3}
+    power: 0.1
+    prefab: {fileID: 7821576854704320039, guid: 5aa56cd29ad906c4f822b110b27c8f61,
+      type: 3}
+    effect: {fileID: 6875249300661609843, guid: c42ae91697bc66540840a9c435c27d51,
+      type: 3}
+  - type: 2
+    name: POWERUP_RELOAD
+    desc: POWERUP_RELOAD_DESC
+    icon: {fileID: 21300000, guid: 59d487b5963ef9b4d85272a76a56e6fa, type: 3}
+    power: -0.1
+    prefab: {fileID: 1532462320307815003, guid: 3ac45d1e937f8154084c3b2b400705b8,
+      type: 3}
+    effect: {fileID: 3721891441780243568, guid: fbb44146748db474c8a76300757efa60,
+      type: 3}

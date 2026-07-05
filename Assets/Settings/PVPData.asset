@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb470ae7435817f4c925cef920e746d6, type: 3}
+  m_Name: PVPData
+  m_EditorClassIdentifier: 
+  sequence:
+  - state: 0
+    scale: {x: 0.8, y: 1}
+    damage: {x: 0.1, y: 0.2}
+    allyScale: {x: 0.8, y: 1}
+    allyDamage: {x: 0.05, y: 0.1}
+  - state: 0
+    scale: {x: 0.8, y: 1}
+    damage: {x: 0.1, y: 0.2}
+    allyScale: {x: 0.8, y: 1}
+    allyDamage: {x: 0.05, y: 0.1}
+  - state: 1
+    scale: {x: 0.8, y: 1}
+    damage: {x: 0.3, y: 0.4}
+    allyScale: {x: 0.8, y: 1}
+    allyDamage: {x: 0.15, y: 0.2}
+  - state: 2
+    scale: {x: 0.8, y: 1}
+    damage: {x: 0.4, y: 0.5}
+    allyScale: {x: 0.8, y: 1}
+    allyDamage: {x: 0.2, y: 0.25}
+  - state: 1
+    scale: {x: 0.8, y: 1}
+    damage: {x: 0.3, y: 0.4}
+    allyScale: {x: 0.8, y: 1}
+    allyDamage: {x: 0.15, y: 0.2}
+  - state: 1
+    scale: {x: 0.8, y: 1}
+    damage: {x: 0.3, y: 0.4}
+    allyScale: {x: 0.8, y: 1}
+    allyDamage: {x: 0.15, y: 0.2}
+  - state: 2
+    scale: {x: 0.8, y: 1}
+    damage: {x: 0.4, y: 0.5}
+    allyScale: {x: 0.8, y: 1}
+    allyDamage: {x: 0.2, y: 0.25}
+  - state: 3
+    scale: {x: 0.8, y: 1}
+    damage: {x: 0.5, y: 0.7}
+    allyScale: {x: 0.8, y: 1}
+    allyDamage: {x: 0.25, y: 0.35}
+  max: 5
